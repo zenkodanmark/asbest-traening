@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Gratis multiple choice træning til asbestarbejde for håndværkere. 20 spørgsmål, facit til sidst.">
+  <meta name="theme-color" content="#1c1917">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Asbesttræning">
+  <title>Asbesttræning</title>
+  <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#indhold">Spring til indhold</a>
+  <header class="site-header">
+    <div class="stripe" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 4 L60 58 H4 Z" fill="#ffd000"></path>
+        <rect x="29.2" y="24" width="5.6" height="18" fill="#1c1917"></rect>
+        <rect x="29.2" y="46" width="5.6" height="5.6" fill="#1c1917"></rect>
+      </svg>
+      <div>
+        <h1>Asbesttræning</h1>
+        <p class="eyebrow">Multiple choice for håndværkere</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="indhold">
+    <section id="view-home" class="view" aria-labelledby="home-title">
+      <div class="wrap">
+        <h2 id="home-title">En prøve på 20 spørgsmål</h2>
+        <div class="card">
+          <p class="lead">Øv dig til asbestprøven. Hver prøve trækker 20 spørgsmål tilfældigt fra banken, og svarmulighederne blandes, så rækkefølgen skifter.</p>
+          <p>Du kan gå tilbage og ændre svar, før du afslutter. Du ser ikke rigtigt og forkert undervejs. Facit, forklaring og kilde vises først til sidst.</p>
+          <p id="pass-rule">Du består med mindst 16 rigtige ud af 20. Det vil sige højst 4 fejl.</p>
+          <p>En ny prøve tager først spørgsmål, du ikke har haft i de seneste prøver. Når banken er brugt op, starter den forfra. Det gemmes kun på denne enhed.</p>
+          <p id="bank-status" class="meta">Henter spørgsmål.</p>
+          <p id="load-error" class="meta" hidden>
+            <button type="button" class="btn btn-secondary" id="retry">Prøv igen</button>
+          </p>
+
+          <form id="setup">
+            <div class="field">
+              <label class="field-label" for="emne">Emne</label>
+              <select id="emne" name="emne">
+                <option value="alle">Alle emner</option>
+              </select>
+              <p class="hint" id="emne-hint">Standard er en blanding fra alle emner.</p>
+            </div>
+            <div class="field">
+              <label class="check">
+                <input id="timer-toggle" name="timer" type="checkbox">
+                <span>Tid på 30 minutter</span>
+              </label>
+              <p class="hint">Som standard er der ingen tidsgrænse. Slår du tiden til, slutter prøven automatisk efter 30 minutter.</p>
+            </div>
+            <div id="continue-wrap" class="stack" hidden>
+              <p id="continue-text">Du har en prøve i gang.</p>
+              <button type="button" class="btn btn-secondary" id="continue-btn">Fortsæt prøve</button>
+            </div>
+            <div class="stack">
+              <button type="submit" class="btn btn-primary btn-xl" id="start" disabled>Start ny prøve</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-exam" class="view" hidden aria-labelledby="q-text">
+      <div class="wrap">
+        <div class="exam-top">
+          <p id="q-progress-text" class="progress-label">Spørgsmål 1 af 20</p>
+          <p id="timer" class="timer" role="timer" hidden>30:00</p>
+        </div>
+        <div
+          id="q-progress"
+          class="progress"
+          role="progressbar"
+          aria-valuemin="1"
+          aria-valuemax="20"
+          aria-valuenow="1"
+          aria-valuetext="Spørgsmål 1 af 20"
+        >
+          <span id="q-progress-fill" class="progress-fill"></span>
+        </div>
+        <p id="q-emne" class="pill"></p>
+        <h2 id="q-text" class="question-text" tabindex="-1"></h2>
+        <form id="answer-form" autocomplete="off">
+          <div id="q-options" class="options" role="radiogroup" aria-labelledby="q-text"></div>
+        </form>
+        <p class="hint">Tastatur: A til D vælger svar. Kun ét svar pr. spørgsmål.</p>
+        <details class="jump" id="jump">
+          <summary>Gå til et spørgsmål</summary>
+          <div id="jump-grid" class="jump-grid"></div>
+        </details>
+        <div class="nav-grid">
+          <button type="button" class="btn btn-secondary" id="btn-prev">Forrige</button>
+          <button type="button" class="btn btn-secondary" id="btn-next">Næste</button>
+          <button type="button" class="btn btn-primary full" id="btn-finish">Afslut prøve</button>
+          <button type="button" class="btn btn-secondary full" id="btn-exam-home">Til forsiden</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-result" class="view" hidden aria-labelledby="result-status">
+      <div class="wrap">
+        <p id="result-score" class="score">0 af 20 rigtige</p>
+        <h2 id="result-status" class="status pass" tabindex="-1">Bestået</h2>
+        <p id="result-detail"></p>
+        <p id="result-time" hidden>Tiden løb ud. Prøven blev afsluttet.</p>
+        <div class="stack">
+          <button type="button" class="btn btn-primary btn-xl" id="btn-new">Ny prøve med nye spørgsmål</button>
+          <button type="button" class="btn btn-secondary" id="btn-home">Til forsiden</button>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filtrer gennemgangen">
+          <button type="button" class="btn btn-secondary" id="filter-alle" aria-pressed="true">Alle spørgsmål</button>
+          <button type="button" class="btn btn-secondary" id="filter-fejl" aria-pressed="false">Kun fejl</button>
+        </div>
+        <p id="review-count" class="meta"></p>
+        <div id="review"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-brand">Zenko Danmark</p>
+      <p>Træningsmateriale, ikke officielt kursusbevis. Tjek altid gældende regler hos Arbejdstilsynet.</p>
+    </div>
+  </footer>
+
+  <dialog id="dialog-finish" aria-labelledby="dialog-finish-title">
+    <h2 id="dialog-finish-title">Afslut prøven?</h2>
+    <p id="dialog-finish-text"></p>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" class="btn btn-secondary" value="stay">Bliv i prøven</button>
+      <button type="submit" class="btn btn-primary" value="yes">Afslut alligevel</button>
+    </form>
+  </dialog>
+
+  <dialog id="dialog-replace" aria-labelledby="dialog-replace-title">
+    <h2 id="dialog-replace-title">Start en ny prøve?</h2>
+    <p>Du har en prøve i gang. En ny prøve erstatter den. Spørgsmålene fra den gamle prøve tæller som brugte.</p>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" class="btn btn-secondary" value="stay">Bliv ved den gamle</button>
+      <button type="submit" class="btn btn-primary" value="yes">Start ny prøve</button>
+    </form>
+  </dialog>
+
+  <noscript>
+    <p class="wrap">Siden skal bruge JavaScript for at vise prøverne. Der er ingen login og ingen sporing.</p>
+  </noscript>
+  <script src="js/logic.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
