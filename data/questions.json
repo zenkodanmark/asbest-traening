@@ -1,0 +1,2760 @@
+[
+  {
+    "id": "q001",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvilken asbesttype udgør ca. 75-80% af al anvendt asbest?",
+    "options": [
+      "Alle typer lige meget",
+      "Blå asbest",
+      "Brun asbest",
+      "Hvid asbest"
+    ],
+    "correct": 3,
+    "forklaring": "Hvid asbest er langt den almindeligste type, men den er ofte forurenet med blå asbest.",
+    "kilde": "Kompendium s. 3"
+  },
+  {
+    "id": "q002",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvilken asbesttype anses for at være den farligste?",
+    "options": [
+      "Blå asbest",
+      "Ingen, alle er lige farlige",
+      "Brun asbest",
+      "Hvid asbest"
+    ],
+    "correct": 0,
+    "forklaring": "Blå asbest forekommer ofte i større koncentrationer og med ekstra tynde fibre.",
+    "kilde": "Kompendium s. 3"
+  },
+  {
+    "id": "q003",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvad bruges brun asbest især til?",
+    "options": [
+      "Gulvbelægning af vinylfliser",
+      "Facadeplader af fibercement",
+      "Tagpap til flade tage",
+      "Varmeisolering i kiselgur"
+    ],
+    "correct": 3,
+    "forklaring": "Brun asbest blev meget brugt i kiselgur til teknisk isolering, fx omkring rørbøjninger.",
+    "kilde": "Kompendium s. 3"
+  },
+  {
+    "id": "q004",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Kan man se asbesttypen ud fra materialets farve?",
+    "options": [
+      "Ja, blå asbest er altid tydeligt blå",
+      "Ja, hvis materialet ikke er malet over",
+      "Ja, men kun for hvid asbest, ikke de andre",
+      "Nej, det afgøres ved prøvetagning"
+    ],
+    "correct": 3,
+    "forklaring": "Farven forsvinder med tiden, og efter kraftig opvarmning bliver alle typer rødbrune.",
+    "kilde": "Kompendium s. 3, 30"
+  },
+  {
+    "id": "q005",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvilken temperatur tåler asbestfibre ifølge kompendiet?",
+    "options": [
+      "Over 900 °C",
+      "Op til ca. 200 °C",
+      "Op til ca. 400 °C",
+      "Op til ca. 600 °C"
+    ],
+    "correct": 0,
+    "forklaring": "Høj varmetålighed nævnes i kompendiet som en af fibrenes egenskaber.",
+    "kilde": "Kompendium s. 1"
+  },
+  {
+    "id": "q006",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvordan er bølgeplader af asbestcement sammensat?",
+    "options": [
+      "10% cement og 90% asbest",
+      "99% cement og 1% asbest",
+      "90% cement og 10% hvid asbest",
+      "50% cement og 50% asbest"
+    ],
+    "correct": 2,
+    "forklaring": "Bølgeplader består af ca. 90% cement og 10% hvid asbest.",
+    "kilde": "Kompendium s. 7"
+  },
+  {
+    "id": "q007",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Op til hvilket år blev grå B5 og B9 bølgeplader lagt på tage?",
+    "options": [
+      "1980",
+      "1975",
+      "1990",
+      "1985"
+    ],
+    "correct": 2,
+    "forklaring": "Grå B5 og B9 blev fremstillet til 1988, men lagt på tage helt til 1990.",
+    "kilde": "Kompendium s. 7"
+  },
+  {
+    "id": "q008",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor meget asbest er der ca. i yderlaget på asbestholdig tagpap?",
+    "options": [
+      "Ca. 3%",
+      "Ca. 60%",
+      "Ca. 30%",
+      "Ca. 10%"
+    ],
+    "correct": 0,
+    "forklaring": "Tagpappen har ca. 3% asbest i yderlaget. Fibrene er bundet af den klæbrige bitumen.",
+    "kilde": "Kompendium s. 9"
+  },
+  {
+    "id": "q009",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor meget asbest kan asbestpap i teknisk isolering indeholde?",
+    "options": [
+      "Op til 25%",
+      "Op til 100%",
+      "Op til 5%",
+      "Op til 10%"
+    ],
+    "correct": 1,
+    "forklaring": "Pap til teknisk isolering kan være næsten ren asbest, mens kiselgur indeholder op til 50%.",
+    "kilde": "Kompendium s. 24"
+  },
+  {
+    "id": "q010",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor meget asbest kan kiselgurisolering på rør indeholde?",
+    "options": [
+      "Op til 3%",
+      "Op til 20%",
+      "Op til 10%",
+      "Op til 50%"
+    ],
+    "correct": 3,
+    "forklaring": "Kiselgur med asbest ses ofte i rørbøjninger og omkring ventiler og flanger.",
+    "kilde": "Kompendium s. 23, 24"
+  },
+  {
+    "id": "q011",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvilket materiale kan indeholde op til 90% blå asbest?",
+    "options": [
+      "Sprøjteasbest",
+      "Eternitskifer",
+      "Fliseklæber",
+      "Tagpap"
+    ],
+    "correct": 0,
+    "forklaring": "Sprøjteasbest blev brugt til lyddæmpning, varmeisolering og brandsikring af stålkonstruktioner.",
+    "kilde": "Kompendium s. 28"
+  },
+  {
+    "id": "q012",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvad blev asbestsnor især brugt til?",
+    "options": [
+      "Pakninger til kedel-, ovn- og pejselåger",
+      "Fugning mellem facadeplader og vinduer",
+      "Armering i støbegulve og i betonbjælker",
+      "Isolering af ventilationskanaler i loftrum"
+    ],
+    "correct": 0,
+    "forklaring": "Asbestsnor er flettet af tynde tråde og indeholder 75-99% hvid asbest.",
+    "kilde": "Kompendium s. 19"
+  },
+  {
+    "id": "q013",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor høj er asbestandelen i tynde, hvide vægplader ved ovne og komfurer?",
+    "options": [
+      "Ca. 50%",
+      "Ca. 99%",
+      "Ca. 25%",
+      "Ca. 10%"
+    ],
+    "correct": 1,
+    "forklaring": "Disse tynde plader er næsten rene asbestplader og blev brugt i begrænset omfang.",
+    "kilde": "Kompendium s. 20"
+  },
+  {
+    "id": "q014",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor meget asbest indeholder asbestloftplader?",
+    "options": [
+      "1 til 3%",
+      "70 til 90%",
+      "9 til 25%",
+      "40 til 60%"
+    ],
+    "correct": 2,
+    "forklaring": "Loftpladerne findes i flere typer og blev fremstillet i perioden 1957 til 1980.",
+    "kilde": "Kompendium s. 14"
+  },
+  {
+    "id": "q015",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor meget asbest kan cementbaseret fliseklæber indeholde?",
+    "options": [
+      "20 til 30%",
+      "80 til 90%",
+      "4 til 7%",
+      "40 til 50%"
+    ],
+    "correct": 2,
+    "forklaring": "Fliseklæber med asbest blev fremstillet frem til 1977 og brugt i stort omfang.",
+    "kilde": "Kompendium s. 15"
+  },
+  {
+    "id": "q016",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvor meget hvid asbest kan terrazzogulve indeholde?",
+    "options": [
+      "Op til 2%",
+      "Op til 60%",
+      "Op til 30%",
+      "Op til 5%"
+    ],
+    "correct": 2,
+    "forklaring": "Terrazzogulve hører til støbegulvene, som især blev brugt fra 1930 til 1970.",
+    "kilde": "Kompendium s. 12"
+  },
+  {
+    "id": "q017",
+    "emne": "Materialekendskab",
+    "spørgsmål": "I hvilken periode havde asbest sin storhedstid i dansk byggeri?",
+    "options": [
+      "1990 til 2000",
+      "1973 til 1988",
+      "1940 til 1955",
+      "1955 til 1965"
+    ],
+    "correct": 1,
+    "forklaring": "Det meste asbest i byggeriet findes fra denne periode.",
+    "kilde": "Kompendium s. 30"
+  },
+  {
+    "id": "q018",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvornår blev asbest i byggeri ulovligt?",
+    "options": [
+      "1995",
+      "1988",
+      "1965",
+      "1980"
+    ],
+    "correct": 1,
+    "forklaring": "Der findes dog mange byggerier op til 1990, hvor asbest også er meget anvendt.",
+    "kilde": "Kompendium s. 30"
+  },
+  {
+    "id": "q019",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvad skal man gøre ved et borehul efter en materialeprøve?",
+    "options": [
+      "Fylde det med støv fra prøven selv",
+      "Lade det stå åbent til næste gang",
+      "Skylle det med lidt vand og tørre",
+      "Forsegle det med tape eller lim"
+    ],
+    "correct": 3,
+    "forklaring": "Huller efter prøvetagning forsegles, og prøven lægges i en ren, mærket plastpose.",
+    "kilde": "Kompendium s. 31"
+  },
+  {
+    "id": "q020",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvad skal arbejdet betragtes som, hvis der er den mindste mistanke om asbest?",
+    "options": [
+      "Arbejde der kun kræver støvmaske",
+      "Asbestarbejde",
+      "Almindeligt byggearbejde",
+      "Arbejde uden særlige regler"
+    ],
+    "correct": 1,
+    "forklaring": "Arbejdet skal udføres efter asbestreglerne, indtil analyse viser noget andet.",
+    "kilde": "BEK 1002 §9 stk. 1 / BEK 1328 §10 stk. 1"
+  },
+  {
+    "id": "q021",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvilke typer asbest nævner bekendtgørelsen?",
+    "options": [
+      "Seks typer, bl.a. chrysotil og crocidolit",
+      "Kun én type, nemlig chrysotil",
+      "Fire typer, bl.a. cement og kiselgur",
+      "Tre typer: hvid, brun og blå asbest"
+    ],
+    "correct": 0,
+    "forklaring": "Bekendtgørelsen nævner actinolit, amosit, anthophyllit, chrysotil, crocidolit og tremolit.",
+    "kilde": "BEK 1002 §2 / BEK 1328 §3"
+  },
+  {
+    "id": "q022",
+    "emne": "Materialekendskab",
+    "spørgsmål": "Hvad bliver der ifølge kompendiet ofte brugt asbest til i badeværelser?",
+    "options": [
+      "Dørkarme af træ",
+      "Spejle",
+      "Vandrør af plast",
+      "Fliseklæber"
+    ],
+    "correct": 3,
+    "forklaring": "Kompendiet nævner, at hver 4. badeværelse indeholder asbest i fliselimen.",
+    "kilde": "Kompendium s. 21"
+  },
+  {
+    "id": "q023",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvor lang kan latenstiden være for lungehindekræft?",
+    "options": [
+      "3 til 5 år",
+      "15 til 50 år",
+      "60 til 80 år",
+      "1 til 3 år"
+    ],
+    "correct": 1,
+    "forklaring": "Sygdommen viser sig hyppigst efter 20 til 30 år.",
+    "kilde": "Kompendium s. 39"
+  },
+  {
+    "id": "q024",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvilken asbestsygdom er en uhelbredelig støvlunge?",
+    "options": [
+      "Kroniske bihulebetændelser",
+      "Lungehindekræft",
+      "Asbestose",
+      "Lungehindeasbestose"
+    ],
+    "correct": 2,
+    "forklaring": "Ved asbestose dannes stift bindevæv i lungerne.",
+    "kilde": "Kompendium s. 40"
+  },
+  {
+    "id": "q025",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Efter hvor mange år bryder asbestose typisk ud?",
+    "options": [
+      "10 til 30 år",
+      "Under 1 år",
+      "50 til 60 år",
+      "1 til 3 år"
+    ],
+    "correct": 0,
+    "forklaring": "Asbestose ses kun hos personer, der har haft væsentlig kontakt med asbest.",
+    "kilde": "Kompendium s. 40"
+  },
+  {
+    "id": "q026",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvad kendetegner lungehindeasbestose?",
+    "options": [
+      "Pletter på lungehinden, normalt ikke ondartet",
+      "Hurtigt voksende kræft i selve lungevævet",
+      "Nyrekræft, der opstår efter ca. 10 år",
+      "Stift bindevæv i lungerne efter store mængder støv"
+    ],
+    "correct": 0,
+    "forklaring": "Lidelsen kan også skyldes andet end asbest.",
+    "kilde": "Kompendium s. 41"
+  },
+  {
+    "id": "q027",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvor meget øges risikoen for lungekræft, hvis man både ryger og udsættes for asbest?",
+    "options": [
+      "Ca. 10 gange",
+      "Ca. 20 gange",
+      "Ca. 2 gange",
+      "Ca. 96 gange"
+    ],
+    "correct": 3,
+    "forklaring": "Risikoen sættes til 1 for dem, der hverken ryger eller udsættes for asbest.",
+    "kilde": "Kompendium s. 43"
+  },
+  {
+    "id": "q028",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvor meget øges risikoen for lungekræft ved asbest alene?",
+    "options": [
+      "5 til 8 gange",
+      "1 gang",
+      "10 gange",
+      "96 gange"
+    ],
+    "correct": 0,
+    "forklaring": "Rygning alene giver ca. 10 gange. Begge dele sammen giver ca. 96 gange.",
+    "kilde": "Kompendium s. 43"
+  },
+  {
+    "id": "q029",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvor meget øges risikoen for lungekræft ved rygning alene?",
+    "options": [
+      "Ca. 5 til 8 gange",
+      "Ca. 10 gange",
+      "Ca. 1 gang",
+      "Ca. 96 gange"
+    ],
+    "correct": 1,
+    "forklaring": "Kombinationen af rygning og asbest er langt farligere end hver for sig.",
+    "kilde": "Kompendium s. 43"
+  },
+  {
+    "id": "q030",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvem rammes typisk af asbestbetinget kræft ifølge kompendiet?",
+    "options": [
+      "Kun personer, der bor i nyere bygninger i mange år",
+      "Personer der næsten dagligt arbejder med det i ½ til 1 år",
+      "Kun personer, der har røget cigaretter i over 10 år",
+      "Kun personer, der har arbejdet med asbest i over 20 år"
+    ],
+    "correct": 1,
+    "forklaring": "Kræft kan altså opstå efter relativt kort tids daglig udsættelse.",
+    "kilde": "Kompendium s. 38"
+  },
+  {
+    "id": "q031",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvor meget mindre end et menneskehår er asbestfibre ifølge kompendiet?",
+    "options": [
+      "Ca. 50 gange",
+      "Ca. 10 gange",
+      "Ca. 2 gange",
+      "Næsten 700 gange"
+    ],
+    "correct": 3,
+    "forklaring": "De ekstremt tynde fibre kan svæve i luften og trænge dybt ned i lungerne.",
+    "kilde": "Kompendium s. 37"
+  },
+  {
+    "id": "q032",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvornår viser kræft i strube, mave, tarm og nyre sig tidligst?",
+    "options": [
+      "Efter 3 år",
+      "Efter 1 år",
+      "Efter 40 år",
+      "Efter 10 til 15 år"
+    ],
+    "correct": 3,
+    "forklaring": "Hyppigst viser sygdommen sig efter 25 til 35 år.",
+    "kilde": "Kompendium s. 38"
+  },
+  {
+    "id": "q033",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvornår er lungehindekræft typisk dødelig efter diagnosen?",
+    "options": [
+      "Inden for 20 år",
+      "Inden for 10 år",
+      "Inden for 1 år",
+      "Inden for 5 år"
+    ],
+    "correct": 2,
+    "forklaring": "Lungehindekræft er en meget alvorlig sygdom med dårlig udsigt.",
+    "kilde": "Kompendium s. 39"
+  },
+  {
+    "id": "q034",
+    "emne": "Sundhedsrisiko",
+    "spørgsmål": "Hvorfor anses blå asbest for farligst?",
+    "options": [
+      "Den er den sværeste at fjerne fra tage og lofter",
+      "Den findes udelukkende i meget gamle tagbelægninger",
+      "Den har ofte højere koncentration og ekstra tynde fibre",
+      "Den er altid dækket af flere tykke lag maling"
+    ],
+    "correct": 2,
+    "forklaring": "Blå asbest er især brugt som sprøjteasbest.",
+    "kilde": "Kompendium s. 3"
+  },
+  {
+    "id": "q035",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Må papirmasker som FFP1, FFP2 og FFP3 bruges til asbestarbejde?",
+    "options": [
+      "Ja, ved korte opgaver",
+      "Ja, men kun FFP3",
+      "Nej",
+      "Ja, hvis man bruger to ad gangen"
+    ],
+    "correct": 2,
+    "forklaring": "Kompendiet markerer tydeligt, at papirmasker ikke må anvendes ved asbestarbejde.",
+    "kilde": "Kompendium s. 57"
+  },
+  {
+    "id": "q036",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvad angiver en beskyttelsesfaktor?",
+    "options": [
+      "Hvor mange gange filteret må skiftes inden kassering",
+      "Hvor mange timer i træk masken må bruges om dagen",
+      "Hvor mange fibre filteret samlet kan optage i alt",
+      "Hvor mange gange koncentrationen nedsættes inde i masken"
+    ],
+    "correct": 3,
+    "forklaring": "Jo højere beskyttelsesfaktor, jo mindre støv indåndes.",
+    "kilde": "Kompendium s. 57"
+  },
+  {
+    "id": "q037",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvor længe må en person højst bruge filtrerende åndedrætsværn uden turbo pr. dag?",
+    "options": [
+      "6 timer",
+      "4 timer",
+      "3 timer",
+      "1 time"
+    ],
+    "correct": 2,
+    "forklaring": "Det gælder støvmasker uden turboenhed.",
+    "kilde": "BEK 1002 §24 stk. 4 / BEK 1328 §25 stk. 4"
+  },
+  {
+    "id": "q038",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvor længe må en person højst bruge turbomaske eller luftforsynet åndedrætsværn pr. dag?",
+    "options": [
+      "3 timer",
+      "8 timer",
+      "2 timer",
+      "6 timer"
+    ],
+    "correct": 3,
+    "forklaring": "Ved nedrivning er grænsen lavere, nemlig 4 timer.",
+    "kilde": "BEK 1002 §24 stk. 2 / BEK 1328 §25 stk. 2"
+  },
+  {
+    "id": "q039",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvor længe må en person højst bruge turbomaske eller luftforsynet åndedrætsværn pr. dag ved nedrivning?",
+    "options": [
+      "6 timer",
+      "4 timer",
+      "2 timer",
+      "3 timer"
+    ],
+    "correct": 1,
+    "forklaring": "Der skal desuden holdes pause af passende længde senest efter 2 timers uafbrudt arbejde.",
+    "kilde": "BEK 1002 §24 stk. 3 / BEK 1328 §25 stk. 3"
+  },
+  {
+    "id": "q040",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvornår skal der senest holdes pause ved nedrivning med turbomaske?",
+    "options": [
+      "Senest efter 4 timers uafbrudt arbejde",
+      "Senest efter 2 timers uafbrudt arbejde",
+      "Først når dagens arbejde er helt slut",
+      "Senest efter 30 minutters uafbrudt arbejde"
+    ],
+    "correct": 1,
+    "forklaring": "Pausen skal have passende længde.",
+    "kilde": "BEK 1002 §24 stk. 3 / BEK 1328 §25 stk. 3"
+  },
+  {
+    "id": "q041",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvor skal motoren til friskluftforsynet åndedrætsværn placeres?",
+    "options": [
+      "Lige ved siden af luftudsugningen",
+      "I frisk luft 1 meter over jorden",
+      "Inde i arbejdsområdet, tæt på støvet",
+      "Inde i slusens midterste kammer"
+    ],
+    "correct": 1,
+    "forklaring": "Slangen må højst være 30 meter lang.",
+    "kilde": "Kompendium s. 60"
+  },
+  {
+    "id": "q042",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvor lang må slangen til friskluftforsynet åndedrætsværn højst være?",
+    "options": [
+      "10 meter",
+      "30 meter",
+      "100 meter",
+      "5 meter"
+    ],
+    "correct": 1,
+    "forklaring": "Motoren lægges i frisk luft 1 meter over jorden.",
+    "kilde": "Kompendium s. 60"
+  },
+  {
+    "id": "q043",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Ved hvilken iltprocent skal der altid bruges friskluftforsyning?",
+    "options": [
+      "Under 17%",
+      "Under 35%",
+      "Under 25%",
+      "Under 50%"
+    ],
+    "correct": 0,
+    "forklaring": "Det gælder fx ved arbejde under jorden.",
+    "kilde": "Kompendium s. 60"
+  },
+  {
+    "id": "q044",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvor ofte skal åndedrætsværnet inspiceres ifølge kompendiet?",
+    "options": [
+      "Én gang om ugen",
+      "Hver tredje uge",
+      "Kun når det er nyt",
+      "Hver dag før brug"
+    ],
+    "correct": 3,
+    "forklaring": "Man tjekker bl.a. maske, membraner, ventilsæt, hovedbånd og filtre.",
+    "kilde": "Kompendium s. 62"
+  },
+  {
+    "id": "q045",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvilken temperatur må vandet højst have ved grundig rengøring af masken?",
+    "options": [
+      "Højst 60 grader",
+      "Højst 90 grader",
+      "Højst 40 grader",
+      "Højst 20 grader"
+    ],
+    "correct": 2,
+    "forklaring": "Brug mild sæbeopløsning og blød børste.",
+    "kilde": "Kompendium s. 63"
+  },
+  {
+    "id": "q046",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvordan tørres masken efter rengøring?",
+    "options": [
+      "Hænges til tørre ved stuetemperatur",
+      "Tørres i tørreskab ved 80 grader",
+      "Blæses tør med trykluft fra kompressor",
+      "Lægges til tørre på en varm radiator"
+    ],
+    "correct": 0,
+    "forklaring": "Masken rengøres hver dag med servietter, ved meget snavs med sæbe og vand.",
+    "kilde": "Kompendium s. 63"
+  },
+  {
+    "id": "q047",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvem skal have udleveret et egnet åndedrætsværn?",
+    "options": [
+      "Kun dem der arbejder over 2 timer",
+      "Kun lederen",
+      "Kun nyansatte",
+      "Alle ansatte"
+    ],
+    "correct": 3,
+    "forklaring": "Arbejdsgiveren skal sørge for egnet åndedrætsværn til alle ansatte.",
+    "kilde": "BEK 1002 §21 stk. 2 / BEK 1328 §22 stk. 2"
+  },
+  {
+    "id": "q048",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvilket udstyr bør man vælge, når der er flere muligheder?",
+    "options": [
+      "Det med højeste beskyttelsesfaktor",
+      "Det billigste udstyr på markedet",
+      "Det man bruger mindst tid på at tage på",
+      "Det letteste og mest behagelige"
+    ],
+    "correct": 0,
+    "forklaring": "Det skyldes, at asbestfibrene er meget små.",
+    "kilde": "Kompendium s. 59"
+  },
+  {
+    "id": "q049",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvad viser displayet på en elektronisk turboenhed?",
+    "options": [
+      "Aktuel fiberkoncentration i luften i rummet",
+      "Temperatur og fugt inde i dragt og maske",
+      "Resttid på batteriet og restkapacitet for filtrene",
+      "Antal timer siden sidste pause og næste pause"
+    ],
+    "correct": 2,
+    "forklaring": "Brugen lagres desuden på en chip i udstyret.",
+    "kilde": "Kompendium s. 61"
+  },
+  {
+    "id": "q050",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvornår skal brugen af åndedrætsværn begrænses?",
+    "options": [
+      "Til det strengt nødvendige",
+      "Til det der føles behageligt",
+      "Aldrig, det bør bruges hele dagen",
+      "Til første halve time"
+    ],
+    "correct": 0,
+    "forklaring": "Der skal holdes pauser under hensyn til belastning og temperatur.",
+    "kilde": "BEK 1002 §24 stk. 1 / BEK 1328 §25 stk. 1"
+  },
+  {
+    "id": "q051",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvilken filterklasse bruges i kompendiets eksempel på turbohelmaske?",
+    "options": [
+      "P1",
+      "P3",
+      "FFP1",
+      "FFP2"
+    ],
+    "correct": 1,
+    "forklaring": "Kompendiets beregningseksempel viser en turbohelmaske med P3-filter.",
+    "kilde": "Kompendium s. 58"
+  },
+  {
+    "id": "q052",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvad bør man gøre ekstra pga. varmebelastning fra sikkerhedsudstyr?",
+    "options": [
+      "Drikke ekstra væske",
+      "Fjerne masken i pauserne på stedet",
+      "Tage dragten af i arbejdsområdet",
+      "Arbejde hurtigere"
+    ],
+    "correct": 0,
+    "forklaring": "Udstyret giver en belastning svarende til 15 til 20 graders højere temperatur.",
+    "kilde": "Kompendium s. 64"
+  },
+  {
+    "id": "q053",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvor mange kamre har den sluse, kompendiet viser?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct": 2,
+    "forklaring": "Slusen kaldes en 3-kammersluse.",
+    "kilde": "Kompendium s. 77"
+  },
+  {
+    "id": "q054",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad sker der i kammer 1, nærmest arbejdsområdet?",
+    "options": [
+      "Man tager gangtøj på",
+      "Masken tages af og lægges til tørre",
+      "Man spiser frokost",
+      "Dragt og maske støvsuges"
+    ],
+    "correct": 3,
+    "forklaring": "Støvsugningen sker, mens dragt og maske stadig er på.",
+    "kilde": "Kompendium s. 77"
+  },
+  {
+    "id": "q055",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad sker der i kammer 2 i slusen?",
+    "options": [
+      "Dragten tages af og masken rengøres",
+      "Man holder frokostpause i kammeret",
+      "Affaldet pakkes og stilles til afhentning",
+      "Man tager arbejdsdragten på til arbejdet"
+    ],
+    "correct": 0,
+    "forklaring": "Kammeret bruges til på- og aftagning af dragt samt rengøring af maske.",
+    "kilde": "Kompendium s. 77"
+  },
+  {
+    "id": "q056",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad viser kompendiets figur ved kammer 3, mod det rene område?",
+    "options": [
+      "Aflevering af affald",
+      "Støvsugning af dragt og maske",
+      "På- og aftag af gangtøj og maske",
+      "På- og aftag af dragt og rengøring af maske"
+    ],
+    "correct": 2,
+    "forklaring": "Kammer 3 er overgangen til det rene område. Kammer 2 er til dragt og rengøring af maske.",
+    "kilde": "Kompendium s. 77"
+  },
+  {
+    "id": "q057",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvor mange gange i timen skal luften i arbejdsområdet mindst udskiftes ifølge kompendiet?",
+    "options": [
+      "Mindst 10 gange",
+      "Mindst 2 gange",
+      "Mindst 4 gange",
+      "Mindst 50 gange"
+    ],
+    "correct": 0,
+    "forklaring": "Det svarer til 10 gange rundfang pr. time.",
+    "kilde": "Kompendium s. 76, 83"
+  },
+  {
+    "id": "q058",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad er formålet med undertryk i det afskærmede område?",
+    "options": [
+      "At gøre rummet køligere og mere behageligt",
+      "At spare på filtrene i luftrenseren og masken",
+      "At få nedtaget materiale til at tørre hurtigere",
+      "At hindre spredning af støv til andre områder"
+    ],
+    "correct": 3,
+    "forklaring": "Den udsugede luft skal renses effektivt og føres til det fri.",
+    "kilde": "BEK 1002 §13 stk. 3 / BEK 1328 §14 stk. 3"
+  },
+  {
+    "id": "q059",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad skal ske med den udsugede luft fra det afskærmede område?",
+    "options": [
+      "Den renses effektivt og føres til det fri",
+      "Den blæses uden rensning ind i naborummet",
+      "Den ledes uden rensning ned i kælderen",
+      "Den blæses ud i slusen og bruges igen"
+    ],
+    "correct": 0,
+    "forklaring": "Det sikrer, at støv ikke spredes til andre områder.",
+    "kilde": "BEK 1002 §13 stk. 3 / BEK 1328 §14 stk. 3"
+  },
+  {
+    "id": "q060",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvordan skal der være adgang til et afskærmet arbejdsområde?",
+    "options": [
+      "Gennem en åben presenning",
+      "Gennem et vindue",
+      "Gennem en luftsluse",
+      "Gennem en almindelig dør"
+    ],
+    "correct": 2,
+    "forklaring": "Afskærmningen sker med støvtæt telt eller lignende.",
+    "kilde": "BEK 1002 §13 stk. 3 / BEK 1328 §14 stk. 3"
+  },
+  {
+    "id": "q061",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvilket tiltag kommer først ved klargøring af arbejdsområdet?",
+    "options": [
+      "Opstilling af slusen",
+      "Opsætning af affaldsmateriale",
+      "Opstilling af stilladser",
+      "Installation af luftrenser"
+    ],
+    "correct": 3,
+    "forklaring": "Slusen opstilles som det sidste i klargøringen.",
+    "kilde": "Kompendium s. 75"
+  },
+  {
+    "id": "q062",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad opstilles som det sidste ved klargøring af arbejdsområdet?",
+    "options": [
+      "El-tavlen",
+      "Støvsugerne",
+      "Luftrenseren",
+      "Slusen"
+    ],
+    "correct": 3,
+    "forklaring": "Først fjernes inventar, derefter installeres udstyr, og til sidst opstilles slusen.",
+    "kilde": "Kompendium s. 75"
+  },
+  {
+    "id": "q063",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvordan klargøres inventar, der skal pakkes ind?",
+    "options": [
+      "Det rystes ude i det fri og pakkes derefter",
+      "Det rengøres med støvsuger og fugtige klude først",
+      "Det vaskes grundigt med en højtryksrenser",
+      "Det pakkes ind som det er, med støvet på"
+    ],
+    "correct": 1,
+    "forklaring": "Højtryksspuling af asbestholdigt materiale er forbudt.",
+    "kilde": "Kompendium s. 75"
+  },
+  {
+    "id": "q064",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad er område 3 i kompendiets miljøvogn?",
+    "options": [
+      "Forurenet depot",
+      "Rent spiseområde",
+      "Baderum",
+      "Opbevaring af affald"
+    ],
+    "correct": 1,
+    "forklaring": "I område 2 opbevares masken og rent tøj.",
+    "kilde": "Kompendium s. 79"
+  },
+  {
+    "id": "q065",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad bruges miljøvognens område 1 til?",
+    "options": [
+      "Spisning og hvile i vognen i pauserne",
+      "Aftagning af arbejdstøj under dragten og bad",
+      "Opbevaring af rent tøj og af masken",
+      "Opbevaring af værktøj og støvsugere"
+    ],
+    "correct": 1,
+    "forklaring": "I miljøvognen bades og masken skylles.",
+    "kilde": "Kompendium s. 79"
+  },
+  {
+    "id": "q066",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvilke faciliteter skal der være ved autorisationskrævende nedrivning?",
+    "options": [
+      "Baderum og to omklædningsrum",
+      "Kun en vaskeplads udendørs",
+      "Kun et omklædningsrum",
+      "Kun et baderum"
+    ],
+    "correct": 0,
+    "forklaring": "Det ene omklædningsrum er til værnemidler, det andet til dagligt tøj.",
+    "kilde": "BEK 1002 §27 stk. 2 / BEK 1328 §28 stk. 2"
+  },
+  {
+    "id": "q067",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvordan skal omklædningsrummene være placeret?",
+    "options": [
+      "Så de ligger side om side uden bad imellem",
+      "Så de ligger i hver sin bygning på pladsen",
+      "Så de deler indgang og ligger ved siden af hinanden",
+      "Så færdsel mellem dem sker gennem baderummet"
+    ],
+    "correct": 3,
+    "forklaring": "Baderummet skal benyttes mellem rummet med værnemidler og rummet med dagligt tøj.",
+    "kilde": "BEK 1002 §27 stk. 2-3 / BEK 1328 §28 stk. 2-3"
+  },
+  {
+    "id": "q068",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvem må benytte omklædningsrummet til værnemidler og arbejdstøj?",
+    "options": [
+      "Alle ansatte i virksomheden uanset opgave",
+      "Kun besøgende og bygherrens folk",
+      "Kun personer der udfører asbestarbejde",
+      "Alle håndværkere på byggepladsen"
+    ],
+    "correct": 2,
+    "forklaring": "Det forhindrer, at forurenet tøj kommer til rene områder.",
+    "kilde": "BEK 1002 §27 stk. 4 / BEK 1328 §28 stk. 4"
+  },
+  {
+    "id": "q069",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvornår skal badet benyttes ifølge kompendiet?",
+    "options": [
+      "Kun når arbejdstiden er helt slut",
+      "Ved pauser og ved arbejdstidsophør",
+      "Kun hvis man selv synes, man er beskidt",
+      "Kun ved ugens afslutning om fredagen"
+    ],
+    "correct": 1,
+    "forklaring": "Det er en del af dekontaminering og hygiejne.",
+    "kilde": "Kompendium s. 78"
+  },
+  {
+    "id": "q070",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad sker der ved 1. hovedrengøring?",
+    "options": [
+      "Slusen tages ned og området frigives med det samme",
+      "Området frigives uden yderligere rengøring eller kontrol",
+      "Alle overflader og inddækninger støvsuges og aftørres",
+      "Alle dragter og filtre kasseres med det samme"
+    ],
+    "correct": 2,
+    "forklaring": "Luftrenseren renser luften de næste mindst 24 timer.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q071",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvor længe renser luftrenseren luften efter en hovedrengøring?",
+    "options": [
+      "Mindst 1 time",
+      "Mindst 24 timer",
+      "Mindst 1 uge",
+      "Mindst 2 timer"
+    ],
+    "correct": 1,
+    "forklaring": "Det gælder både 1. og 2. hovedrengøring.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q072",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvornår fjernes inddækninger, fx på radiatorer?",
+    "options": [
+      "Ved 2. hovedrengøring",
+      "Midt i nedtagningen",
+      "Efter at området er frigivet",
+      "Før arbejdet starter"
+    ],
+    "correct": 0,
+    "forklaring": "Der rengøres også bag inddækningerne.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q073",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvornår fjernes slusen?",
+    "options": [
+      "Så snart selve nedtagningen er afsluttet og ryddet",
+      "Når alt affald er kørt væk fra arbejdsstedet",
+      "Når kvalitetskontrollen er bestået og området frigives",
+      "Lige efter 1. hovedrengøring er afsluttet"
+    ],
+    "correct": 2,
+    "forklaring": "Er resultatet ikke godt nok, gentages rengøringen.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q074",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad bruges en geltapetest til?",
+    "options": [
+      "At måle temperaturen og fugten i hele rummet",
+      "At måle undertrykket i det afskærmede område",
+      "At se om der er asbestfibre på en overflade",
+      "At måle luftens fiberkoncentration i rummet"
+    ],
+    "correct": 2,
+    "forklaring": "Metoden er hurtig, enkel og praktisk.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q075",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad gælder for værnemidler under rengøring af arbejdsområdet?",
+    "options": [
+      "De bæres, indtil rummet er rent nok til frigivelse",
+      "De tages af, så snart selve nedtagningen er færdig",
+      "De bæres kun af den medarbejder, der støvsuger",
+      "De kan undværes, når der kun støvsuges og vaskes"
+    ],
+    "correct": 0,
+    "forklaring": "Der er stadig risiko for asbeststøv under rengøringen.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q076",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvad skal der ske før et asbestarbejde afsluttes?",
+    "options": [
+      "Kun rengøring af værktøjet og støvsugerne",
+      "Slutrengøring og ved indendørsarbejde grundig udluftning",
+      "Kun en hurtig fejning af gulvet uden udluftning",
+      "Ingen rengøring, hvis området har haft undertryk"
+    ],
+    "correct": 1,
+    "forklaring": "Slutrengøring er en del af arbejdet.",
+    "kilde": "BEK 1002 §20 stk. 1 / BEK 1328 §21 stk. 1"
+  },
+  {
+    "id": "q077",
+    "emne": "Arbejdsområde og sluse",
+    "spørgsmål": "Hvem må have adgang til områder med asbestarbejde?",
+    "options": [
+      "Alle, der har fået udleveret et gyldigt besøgsbevis",
+      "Alle, der bærer sikkerhedssko og hjelm på pladsen",
+      "Alle ansatte i bygningen og alle deres besøgende",
+      "Kun dem der udfører asbestarbejde eller nødvendigt arbejde"
+    ],
+    "correct": 3,
+    "forklaring": "Områderne skal være tydeligt afgrænset.",
+    "kilde": "BEK 1002 §13 stk. 1 / BEK 1328 §14 stk. 1"
+  },
+  {
+    "id": "q078",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvilken slags værktøj anbefaler kompendiet?",
+    "options": [
+      "Trykluftsmejsel til hurtig nedtagning",
+      "Almindelig vinkelsliber til plader",
+      "Hurtigtgående og kraftigt elværktøj",
+      "Hånddrevet eller langsomtgående værktøj"
+    ],
+    "correct": 3,
+    "forklaring": "Det begrænser støvudviklingen.",
+    "kilde": "Kompendium s. 81"
+  },
+  {
+    "id": "q079",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvordan behandles asbestholdigt materiale for at begrænse støv?",
+    "options": [
+      "Det børstes tørt med en hård kost",
+      "Det befugtes med vand, evt. støvbinder",
+      "Det slibes glat med en vinkelsliber",
+      "Det blæses rent med kraftig trykluft"
+    ],
+    "correct": 1,
+    "forklaring": "Befugtning er en af de syv arbejdsmetoder i kompendiet.",
+    "kilde": "Kompendium s. 81"
+  },
+  {
+    "id": "q080",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvilken type støvsuger skal bruges til asbest?",
+    "options": [
+      "Godkendt støvsuger med filter klasse H",
+      "Industristøvsuger med almindeligt papirfilter",
+      "Støvsuger med papirpose uden mærkning",
+      "Almindelig husholdningsstøvsuger med filter"
+    ],
+    "correct": 0,
+    "forklaring": "Støvsugeren skal være egnet til formålet.",
+    "kilde": "Kompendium s. 84"
+  },
+  {
+    "id": "q081",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvad skal gøres, hvis støvudvikling ikke kan hindres?",
+    "options": [
+      "Man åbner vinduer og døre for at lufte ud",
+      "Man arbejder hurtigere og tager færre pauser",
+      "Støvet fjernes så vidt muligt med procesudsug",
+      "Man sætter flere personer på opgaven samtidig"
+    ],
+    "correct": 2,
+    "forklaring": "Kan procesudsug ikke fjerne støvet effektivt, befugtes luften løbende.",
+    "kilde": "BEK 1002 §14 stk. 2-3 / BEK 1328 §15 stk. 2-3"
+  },
+  {
+    "id": "q082",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvad skal ske, hvis procesudsug ikke kan fjerne støvet effektivt?",
+    "options": [
+      "Arbejdet flyttes til natten i stedet",
+      "Støvet i luften befugtes løbende",
+      "Arbejdet fortsætter uden tiltag",
+      "Støvet blæses ud af døren med blæser"
+    ],
+    "correct": 1,
+    "forklaring": "Målet er, at støvet lægger sig.",
+    "kilde": "BEK 1002 §14 stk. 3 / BEK 1328 §15 stk. 3"
+  },
+  {
+    "id": "q083",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvad skal procesudsug være forsynet med?",
+    "options": [
+      "En lyddæmper, der dæmper støjen fra udsuget",
+      "En kontrolanordning der advarer ved for lidt luft",
+      "Et ekstra papirfilter, der skiftes hver dag",
+      "En timer, der slukker udsuget automatisk efter en time"
+    ],
+    "correct": 1,
+    "forklaring": "Anordningen advarer, når mængden af udsuget luft falder for meget.",
+    "kilde": "BEK 1002 §16 / BEK 1328 §17"
+  },
+  {
+    "id": "q084",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Er højtryksspuling af asbestholdigt materiale tilladt?",
+    "options": [
+      "Nej, det er forbudt",
+      "Ja, hvis der bruges beskyttelsesdragt",
+      "Ja, hvis vandet opsamles",
+      "Ja, udendørs"
+    ],
+    "correct": 0,
+    "forklaring": "Der kan ikke dispenseres fra forbuddet.",
+    "kilde": "BEK 1002 §18, §41 stk. 2 / BEK 1328 §19, §41 stk. 2"
+  },
+  {
+    "id": "q085",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvordan skal tekniske hjælpemidler rengøres?",
+    "options": [
+      "Med en almindelig kost og en fejebakke",
+      "Med trykluft direkte i arbejdsområdet",
+      "I en almindelig vaskemaskine på værkstedet",
+      "Særskilt med udstyr egnet til formålet"
+    ],
+    "correct": 3,
+    "forklaring": "Det forhindrer, at støv spredes.",
+    "kilde": "BEK 1002 §17 / BEK 1328 §18"
+  },
+  {
+    "id": "q086",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvornår skal der rengøres under et asbestarbejde?",
+    "options": [
+      "Kun hvis der ses støv",
+      "Kun når arbejdet er færdigt",
+      "Kun én gang om ugen",
+      "Løbende"
+    ],
+    "correct": 3,
+    "forklaring": "Der skal derudover foretages grundig slutrengøring.",
+    "kilde": "BEK 1002 §19 / BEK 1328 §20"
+  },
+  {
+    "id": "q087",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvor mange personer må udsættes for asbeststøv?",
+    "options": [
+      "Mindst to personer ad gangen",
+      "Kun dem der er ansat for nylig",
+      "Så få som muligt, et minimum",
+      "Alle der er på byggepladsen"
+    ],
+    "correct": 2,
+    "forklaring": "Antallet af udsatte skal begrænses til et minimum.",
+    "kilde": "BEK 1002 §8 stk. 3 / BEK 1328 §9 stk. 3"
+  },
+  {
+    "id": "q088",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvordan skal asbestholdige plader fjernes ifølge kompendiet?",
+    "options": [
+      "Kontrolleret og i hel tilstand",
+      "Skæres i stykker med en vinkelsliber",
+      "Kastes ned fra taget i en container",
+      "Knuses til mindre stykker på stedet"
+    ],
+    "correct": 0,
+    "forklaring": "Det begrænser støvudviklingen mest muligt.",
+    "kilde": "Kompendium s. 81"
+  },
+  {
+    "id": "q089",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvordan kan asbesten suges væk direkte under arbejdet?",
+    "options": [
+      "Direkte ned i en åben container",
+      "Direkte ud i et ventilationsanlæg",
+      "Direkte ind i en almindelig støvsuger",
+      "Direkte ud i en miljøboks"
+    ],
+    "correct": 3,
+    "forklaring": "Miljøboksen skal sikre mindst 10 luftskift i timen.",
+    "kilde": "Kompendium s. 81, 83"
+  },
+  {
+    "id": "q090",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvad menes med indkapsling af affald i kompendiets arbejdsmetoder?",
+    "options": [
+      "Affaldet ligger åbent til tørre i solen",
+      "Affaldet brændes af i en spand på stedet",
+      "Affaldet pakkes ind, så støv ikke spredes",
+      "Affaldet males med hvid maling og lades stå"
+    ],
+    "correct": 2,
+    "forklaring": "Det er den syvende arbejdsmetode.",
+    "kilde": "Kompendium s. 81"
+  },
+  {
+    "id": "q091",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvad skal arbejdsmetoder og hjælpemidler leve op til?",
+    "options": [
+      "De skal være de hurtigst mulige at bruge",
+      "De skal være billigst mulige i anskaffelse",
+      "De skal begrænse støvudvikling mest muligt",
+      "De skal bruge flest mulige maskiner og folk"
+    ],
+    "correct": 2,
+    "forklaring": "Det er et grundkrav til asbestarbejde.",
+    "kilde": "BEK 1002 §14 stk. 1 / BEK 1328 §15 stk. 1"
+  },
+  {
+    "id": "q092",
+    "emne": "Åndedrætsværn",
+    "spørgsmål": "Hvilke tre hovedtyper af åndedrætsværn viser kompendiet?",
+    "options": [
+      "Papirmasker FFP1, støvmasker uden turbo og svejsemasker",
+      "Filterhætter, papirmasker, tørklæder og engangsklude",
+      "Undertryksmasker, motordrevne masker og trykluftsapparater",
+      "Støvmasker, beskyttelsesbriller, høreværn og hjelme"
+    ],
+    "correct": 2,
+    "forklaring": "Kompendiet viser typerne som undertryksmasker, motordrevet åndedrætsværn og trykluftsapparater.",
+    "kilde": "Kompendium s. 55"
+  },
+  {
+    "id": "q093",
+    "emne": "Værktøj og støvnedbringelse",
+    "spørgsmål": "Hvad gav de højeste personbårne målinger ved tagpladearbejde i kompendiet?",
+    "options": [
+      "Indpakning af tagplader",
+      "Normal nedtagning af tagplader",
+      "Alle gav præcis samme resultat",
+      "Skånsom nedtagning af tagplader"
+    ],
+    "correct": 1,
+    "forklaring": "Normal nedtagning gav 46.557 til 130.322 fibre/m³, skånsom nedtagning 7.230 til 9.671.",
+    "kilde": "Kompendium s. 70, 71, 72"
+  },
+  {
+    "id": "q094",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvad skal der ske med engangsdragter efter brug?",
+    "options": [
+      "De vaskes ved 60 grader og bruges igen",
+      "De smides ud sammen med dagrenovationen",
+      "De bruges igen næste dag, hvis de er hele",
+      "De kasseres som asbestholdigt affald"
+    ],
+    "correct": 3,
+    "forklaring": "Brugte engangsdragter samles i lukket emballage og håndteres som asbestholdigt affald.",
+    "kilde": "Kompendium s. 65. BEK 1002 §23 stk. 4 / BEK 1328 §24 stk. 4"
+  },
+  {
+    "id": "q095",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvilken dragttype nævner kompendiet som eksempel på en engangsdragt til asbest?",
+    "options": [
+      "Almindelige malerbukser med bomuldsjakke",
+      "Åben kedeldragt af bomuld uden hætte",
+      "Heldækkende dragt med hætte af type 5/6",
+      "Regntøj af gummi uden tætsluttende hætte"
+    ],
+    "correct": 2,
+    "forklaring": "Dragten skal slutte tæt om hoved, ankler og håndled.",
+    "kilde": "Kompendium s. 64, 65"
+  },
+  {
+    "id": "q096",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvordan skal dragten slutte om hoved, ankler og håndled?",
+    "options": [
+      "Tæt, og tapes til ankler og håndled",
+      "Åbent ved håndled og ankler for køling",
+      "Løst, så der kommer frisk luft ind",
+      "Kun tapet fast om halsen og ved livet"
+    ],
+    "correct": 0,
+    "forklaring": "Hætten har elastik, og dragten tapes til handsker og fodtøj.",
+    "kilde": "Kompendium s. 64"
+  },
+  {
+    "id": "q097",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvilken type dragt giver den højeste beskyttelse i inddelingen type 1 til 6?",
+    "options": [
+      "Type 1",
+      "Type 5",
+      "Type 3",
+      "Type 6"
+    ],
+    "correct": 0,
+    "forklaring": "Kompendiet kræver mindst klasse 5/6 ved asbestsanering.",
+    "kilde": "Kompendium s. 65"
+  },
+  {
+    "id": "q098",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvorfor kan almindelige sikkerhedssko med snørebånd eller velcro ikke bruges direkte?",
+    "options": [
+      "De er for dyre at kassere efter brug",
+      "De er for tunge at gå i hele dagen",
+      "De kan ikke holde tapen til dragten",
+      "De er umulige at rengøre for støv"
+    ],
+    "correct": 3,
+    "forklaring": "Man kan bruge støvleovertræk eller gummistøvler i stedet.",
+    "kilde": "Kompendium s. 66"
+  },
+  {
+    "id": "q099",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvad skal handsker til asbestarbejde være?",
+    "options": [
+      "Af stof med strikket manchet, der sidder løst",
+      "Korte og løstsiddende, så hænderne kan ånde",
+      "Støvtætte og gerne lange, så de kan tapes på",
+      "Kun varme vinterhandsker uden tætte sømme"
+    ],
+    "correct": 2,
+    "forklaring": "En inderhandske af bomuld gør støvtætte handsker mere behagelige.",
+    "kilde": "Kompendium s. 67"
+  },
+  {
+    "id": "q100",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Må personlige værnemidler bæres uden for området med asbestarbejde?",
+    "options": [
+      "Ja, hvis man kun går kort",
+      "Nej, aldrig",
+      "Ja, hvis de er rengjort med klud",
+      "Ja, til frokostpausen"
+    ],
+    "correct": 1,
+    "forklaring": "Værnemidler skal blive i området og håndteres hensigtsmæssigt.",
+    "kilde": "BEK 1002 §22 / BEK 1328 §23"
+  },
+  {
+    "id": "q101",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvad skal ske med værnemidler, før de tages af?",
+    "options": [
+      "De rystes i det fri",
+      "De sprøjtes med vand under højt tryk",
+      "De rengøres for støv",
+      "De efterlades beskidte"
+    ],
+    "correct": 2,
+    "forklaring": "Rengøringen sker i sluse eller rengøringsområde, før dragten tages af.",
+    "kilde": "BEK 1002 §23 stk. 1 / BEK 1328 §24 stk. 1"
+  },
+  {
+    "id": "q102",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvad skal ske med værnemidler efter brug?",
+    "options": [
+      "De kontrolleres, rengøres og lægges på et fast sted",
+      "De lægges i bilen, så de kan tørre til i morgen",
+      "De tages med hjem til rengøring i vaskemaskinen",
+      "De hænges frit op i omklædningsrummet uden rengøring"
+    ],
+    "correct": 0,
+    "forklaring": "Rengøringen sker særskilt med udstyr egnet til formålet.",
+    "kilde": "BEK 1002 §23 stk. 2 / BEK 1328 §24 stk. 2"
+  },
+  {
+    "id": "q103",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvordan skal forurenet arbejdstøj transporteres til vask?",
+    "options": [
+      "I en åben vasketøjskurv, som lægges bag i bilen",
+      "I lukket, mærket emballage der advarer om asbeststøv",
+      "Løst i bilens bagagerum sammen med andet tøj",
+      "I en almindelig plastsæk uden mærkning eller advarsel"
+    ],
+    "correct": 1,
+    "forklaring": "Tøjet skal vaskes adskilt fra andet tøj.",
+    "kilde": "BEK 1002 §23 stk. 3 / BEK 1328 §24 stk. 3"
+  },
+  {
+    "id": "q104",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvad gælder for rygning, spisning og drikke i et område med asbestarbejde?",
+    "options": [
+      "Det er tilladt i arbejdsområdet efter arbejdstid",
+      "Det er forbudt, og tobak og mad må ikke opbevares der",
+      "Det er tilladt, hvis et vindue står åbent hele tiden",
+      "Det er tilladt, hvis man har vasket hænder først"
+    ],
+    "correct": 1,
+    "forklaring": "Det gælder alle arbejdslokaler og områder med risiko for asbeststøv.",
+    "kilde": "BEK 1002 §25 / BEK 1328 §26"
+  },
+  {
+    "id": "q105",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvornår skal de ansatte gennemgå dekontaminering?",
+    "options": [
+      "Før pauser og før arbejdsstedet forlades",
+      "Kun hvis tøjet er synligt beskidt af støv",
+      "Kun én gang om ugen, når der er tid",
+      "Kun når arbejdstiden er slut for dagen"
+    ],
+    "correct": 0,
+    "forklaring": "Det mindsker risikoen for at sprede asbeststøv til rene områder.",
+    "kilde": "BEK 1002 §26 / BEK 1328 §27"
+  },
+  {
+    "id": "q106",
+    "emne": "Værnemidler på og af",
+    "spørgsmål": "Hvad bør man gøre under rengøring, indtil rummet er rent nok til at blive frigivet?",
+    "options": [
+      "Bruge almindeligt arbejdstøj i stedet",
+      "Tage dragten af for at undgå varme",
+      "Tage masken af for at se bedre",
+      "Fortsætte med at bære værnemidler"
+    ],
+    "correct": 3,
+    "forklaring": "Der kan stadig være asbeststøv i rummet under rengøringen.",
+    "kilde": "Kompendium s. 82"
+  },
+  {
+    "id": "q107",
+    "emne": "Affald",
+    "spørgsmål": "Hvor hurtigt skal asbestholdigt materiale samles og fjernes fra arbejdsstedet?",
+    "options": [
+      "Inden for en uge",
+      "Hurtigst muligt",
+      "Når arbejdet er helt færdigt",
+      "Når det er blevet tørt"
+    ],
+    "correct": 1,
+    "forklaring": "Det skal håndteres som affald.",
+    "kilde": "BEK 1002 §29 / BEK 1328 §30"
+  },
+  {
+    "id": "q108",
+    "emne": "Affald",
+    "spørgsmål": "Hvordan skal asbestholdigt affald opbevares og transporteres?",
+    "options": [
+      "I egnet, lukket emballage",
+      "I almindelige plastspande uden låg",
+      "Under en tætsluttende presenning",
+      "I åbne bigbags på et fladt sted"
+    ],
+    "correct": 0,
+    "forklaring": "Det gælder alt asbestholdigt affald.",
+    "kilde": "BEK 1002 §30 stk. 1 / BEK 1328 §31 stk. 1"
+  },
+  {
+    "id": "q109",
+    "emne": "Affald",
+    "spørgsmål": "Hvad skal ske med støvende asbestaffald, før det emballeres?",
+    "options": [
+      "Det skal befugtes",
+      "Det skal blæses rent",
+      "Det skal sorteres med hænderne",
+      "Det skal tørres i solen"
+    ],
+    "correct": 0,
+    "forklaring": "Befugtning binder støvet og begrænser spredning af fibre.",
+    "kilde": "BEK 1002 §30 stk. 2 / BEK 1328 §31 stk. 2"
+  },
+  {
+    "id": "q110",
+    "emne": "Affald",
+    "spørgsmål": "Hvad skal der stå på emballage med asbestholdigt affald?",
+    "options": [
+      "Navnet på bygherren og firmaet",
+      "Datoen for fjernelsen af materialet",
+      "Vægten af hver emballage",
+      "At emballagen indeholder asbest"
+    ],
+    "correct": 3,
+    "forklaring": "Mærkningen skal oplyse, at indholdet er asbest.",
+    "kilde": "BEK 1002 §31 / BEK 1328 §32"
+  },
+  {
+    "id": "q111",
+    "emne": "Affald",
+    "spørgsmål": "Hvordan håndteres kasserede personlige værnemidler?",
+    "options": [
+      "De efterlades i arbejdsområdet til næste gang",
+      "De samles i lukket emballage som asbestaffald",
+      "De brændes af i en tønde på arbejdsstedet",
+      "De kastes i en almindelig byggecontainer"
+    ],
+    "correct": 1,
+    "forklaring": "Det gælder fx engangsdragter.",
+    "kilde": "BEK 1002 §23 stk. 4 / BEK 1328 §24 stk. 4"
+  },
+  {
+    "id": "q112",
+    "emne": "Affald",
+    "spørgsmål": "Hvilken arbejdsmetode i kompendiet handler om affald?",
+    "options": [
+      "Brug af affaldet som fyldmateriale",
+      "Opbevaring af affald i åbne bigbags",
+      "Indkapsling af affald",
+      "Befugtning af affald med olie"
+    ],
+    "correct": 2,
+    "forklaring": "Indkapsling er den syvende arbejdsmetode på listen.",
+    "kilde": "Kompendium s. 81"
+  },
+  {
+    "id": "q113",
+    "emne": "Affald",
+    "spørgsmål": "Hvad hører til nedrivning ifølge bekendtgørelsen, ud over fjernelsen?",
+    "options": [
+      "Kun køb og levering af værktøj til arbejdet",
+      "Kun rengøring uden håndtering af affald",
+      "Kun transport af affaldet til lossepladsen",
+      "Rengøring og håndtering af affald på stedet"
+    ],
+    "correct": 3,
+    "forklaring": "Det omfatter også klargøring af affaldet til at blive fjernet.",
+    "kilde": "BEK 1002 §5 / BEK 1328 §6"
+  },
+  {
+    "id": "q114",
+    "emne": "Affald",
+    "spørgsmål": "Hvad skal man gøre med asbeststøv, ud over asbestholdigt materiale?",
+    "options": [
+      "Lade det ligge til næste dag",
+      "Støvsuge det med almindelig støvsuger",
+      "Samle det og håndtere det som affald",
+      "Blæse det ud i det fri"
+    ],
+    "correct": 2,
+    "forklaring": "Støvet skal fjernes fra arbejdsstedet hurtigst muligt.",
+    "kilde": "BEK 1002 §29 / BEK 1328 §30"
+  },
+  {
+    "id": "q115",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvilken undertekst skal advarselsskiltet have under asbestarbejde?",
+    "options": [
+      "FARE! ASBEST. Adgang kun for ansatte med maske",
+      "OBS! STØVFARE. Brug altid støvmaske i området",
+      "PAS PÅ! ARBEJDE I GANG. Hold afstand til området",
+      "PAS PÅ! ASBESTARBEJDE. Ingen adgang for uvedkommende"
+    ],
+    "correct": 3,
+    "forklaring": "Skiltet skal være opsat under asbestarbejde.",
+    "kilde": "BEK 1002 §13 stk. 2 / BEK 1328 §14 stk. 2"
+  },
+  {
+    "id": "q116",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvor meget af arbejdsområdet skal afmærkes ifølge kompendiet?",
+    "options": [
+      "Kun selve indgangen til området",
+      "Hele arbejdsområdet, tydeligt",
+      "Kun de mest støvede dele af området",
+      "Kun slusen og området lige uden for"
+    ],
+    "correct": 1,
+    "forklaring": "Skiltene advarer om asbestfare og om, at der er adgang forbudt.",
+    "kilde": "Kompendium s. 74"
+  },
+  {
+    "id": "q117",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvad skal områder med asbestarbejde være?",
+    "options": [
+      "Afgrænset kun om natten",
+      "Mærket med et enkelt klistermærke",
+      "Åbne mod gangarealer",
+      "Tydeligt afgrænset"
+    ],
+    "correct": 3,
+    "forklaring": "Så kun personer med ærinde kan komme ind.",
+    "kilde": "BEK 1002 §13 stk. 1 / BEK 1328 §14 stk. 1"
+  },
+  {
+    "id": "q118",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvornår skal advarselsskiltet være opsat?",
+    "options": [
+      "Kun efter arbejdet",
+      "Kun før arbejdet starter",
+      "Under asbestarbejde",
+      "Kun ved nedrivning"
+    ],
+    "correct": 2,
+    "forklaring": "Skiltet gælder under al asbestarbejde.",
+    "kilde": "BEK 1002 §13 stk. 2 / BEK 1328 §14 stk. 2"
+  },
+  {
+    "id": "q119",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvilken afskærmning kræves ved asbestarbejde med væsentligt støv, især nedrivning?",
+    "options": [
+      "Støvtæt telt eller lignende med luftsluse og undertryk",
+      "En presenning, der hænges løst op uden sluse",
+      "Almindeligt afspærringsbånd med advarselsskilte",
+      "Et bærbart skilt ved indgangen til området"
+    ],
+    "correct": 0,
+    "forklaring": "Den udsugede luft skal renses effektivt og føres til det fri.",
+    "kilde": "BEK 1002 §13 stk. 3 / BEK 1328 §14 stk. 3"
+  },
+  {
+    "id": "q120",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvad advarer skiltene om ifølge kompendiet?",
+    "options": [
+      "Asbestfare og at der er adgang forbudt",
+      "Støjfare og krav om brug af høreværn",
+      "Faldfare og fare for brand i taget",
+      "Kun fare for kemikalier og gas"
+    ],
+    "correct": 0,
+    "forklaring": "Skiltningen kombinerer to budskaber.",
+    "kilde": "Kompendium s. 74"
+  },
+  {
+    "id": "q121",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvem skal asbestarbejde anmeldes til?",
+    "options": [
+      "Kommunen",
+      "Erhvervsstyrelsen",
+      "Arbejdstilsynet",
+      "Politiet"
+    ],
+    "correct": 2,
+    "forklaring": "Anmeldelsen foretages af arbejdsgiveren.",
+    "kilde": "BEK 1002 §10 stk. 1 / BEK 1328 §11 stk. 1"
+  },
+  {
+    "id": "q122",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvordan foretages en anmeldelse?",
+    "options": [
+      "Telefonisk til Arbejdstilsynets omstilling",
+      "Ved personligt fremmøde på Arbejdstilsynets kontor",
+      "Pr. brev sendt til Arbejdstilsynets kontor",
+      "Digitalt via en selvbetjeningsløsning på Virk"
+    ],
+    "correct": 3,
+    "forklaring": "Anmeldelsen skal indeholde bestemte oplysninger.",
+    "kilde": "BEK 1002 §11 stk. 1 / BEK 1328 §12 stk. 1"
+  },
+  {
+    "id": "q123",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvornår skal asbestarbejde anmeldes?",
+    "options": [
+      "Kun hvis tilsynet beder om det i løbet af arbejdet",
+      "Før start, så vidt muligt senest 3 dage forinden",
+      "Senest en uge efter at arbejdet er afsluttet",
+      "Inden for 14 dage efter at arbejdet er startet"
+    ],
+    "correct": 1,
+    "forklaring": "Anmeldelsen gøres før arbejdet påbegyndes.",
+    "kilde": "BEK 1002 §10 stk. 1 / BEK 1328 §11 stk. 1"
+  },
+  {
+    "id": "q124",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvilket arbejde kræver ikke anmeldelse, hvis eksponeringen er sporadisk og svag?",
+    "options": [
+      "Fjernelse af sprøjteasbest fra stålbjælker",
+      "Fjernelse af asbestisolering fra en kedel",
+      "Indkapsling af asbestholdigt materiale i god stand",
+      "Nedrivning af asbestholdige plader på et tag"
+    ],
+    "correct": 2,
+    "forklaring": "Grænseværdien må klart ikke overskrides.",
+    "kilde": "BEK 1002 §10 stk. 2 / BEK 1328 §11 stk. 2"
+  },
+  {
+    "id": "q125",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvilken af disse opgaver er undtaget fra anmeldelse, hvis eksponeringen er sporadisk og svag?",
+    "options": [
+      "Overvågning og kontrol af luft samt prøveindsamling",
+      "Rengøring og oprydning efter en brand i bygningen",
+      "Nedtagning af asbestholdige loftplader i en skole",
+      "Fjernelse af letsmuldrende rørisolering i kælderen"
+    ],
+    "correct": 0,
+    "forklaring": "Der må ikke forventes overskridelse af grænseværdien.",
+    "kilde": "BEK 1002 §10 stk. 2 / BEK 1328 §11 stk. 2"
+  },
+  {
+    "id": "q126",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvornår skal der foretages en ny anmeldelse?",
+    "options": [
+      "Hver gang man skifter til et andet værktøj",
+      "Hver 14. dag, så længe arbejdet står på",
+      "Når ændringer kan give væsentligt øget udsættelse",
+      "Hver gang en ny kollega starter på pladsen"
+    ],
+    "correct": 2,
+    "forklaring": "Det gælder, hvis arbejdsvilkårene ændres væsentligt.",
+    "kilde": "BEK 1002 §10 stk. 3 / BEK 1328 §11 stk. 3"
+  },
+  {
+    "id": "q127",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvem skal have adgang til anmeldelsens oplysninger på arbejdsstedet?",
+    "options": [
+      "Kun Arbejdstilsynet",
+      "De ansatte",
+      "Kun lederen",
+      "Kun bygherren"
+    ],
+    "correct": 1,
+    "forklaring": "Oplysningerne skal være tilgængelige på arbejdsstedet.",
+    "kilde": "BEK 1002 §10 stk. 4 / BEK 1328 §11 stk. 4"
+  },
+  {
+    "id": "q128",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvad skal en anmeldelse bl.a. indeholde om personerne, der skal udføre arbejdet?",
+    "options": [
+      "Nummerplader og kørekort for hver enkelt person",
+      "Lønforhold og tidligere arbejdsgivere i faget",
+      "Alder, civilstand og antal børn i hjemmet",
+      "Uddannelse og dato for seneste helbredsundersøgelse"
+    ],
+    "correct": 3,
+    "forklaring": "Listen skal indeholde de personer, der forventes at udføre arbejdet.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 6 / BEK 1328 §12 stk. 2 nr. 6"
+  },
+  {
+    "id": "q129",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvilke oplysninger om asbest skal anmeldelsen indeholde, hvis de er kendt?",
+    "options": [
+      "Prisen på materialerne",
+      "Asbesttype og mængder",
+      "Fabrikantens navn",
+      "Materialernes farve"
+    ],
+    "correct": 1,
+    "forklaring": "Oplysningerne gives, hvis de er kendt.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 7 / BEK 1328 §12 stk. 2 nr. 7"
+  },
+  {
+    "id": "q130",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvilken af disse oplysninger skal en anmeldelse indeholde?",
+    "options": [
+      "Navn og telefonnummer på kontaktperson",
+      "Antal toiletter og kantinepladser på pladsen",
+      "Arbejdsgiverens kontonummer til lønudbetaling",
+      "Bygherrens CPR-nummer og bankoplysninger"
+    ],
+    "correct": 0,
+    "forklaring": "Anmeldelsen indeholder også virksomhedens navn, adresse og telefonnummer.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 2 / BEK 1328 §12 stk. 2 nr. 2"
+  },
+  {
+    "id": "q131",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvilke datoer skal en anmeldelse indeholde?",
+    "options": [
+      "Datoen for ansattes seneste ferie og fridage",
+      "Kun den tidligste startdato for arbejdet",
+      "Kun den forventede slutdato for arbejdet",
+      "Tidligste startdato og forventet slutdato"
+    ],
+    "correct": 3,
+    "forklaring": "Det gør tilsynet i stand til at planlægge tilsyn.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 4 / BEK 1328 §12 stk. 2 nr. 4"
+  },
+  {
+    "id": "q132",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvilket antal skal anmeldelsen indeholde?",
+    "options": [
+      "Antal biler og maskiner der holder på pladsen",
+      "Antal timer der afsættes til frokost og pauser",
+      "Antal personer der forventes at udføre arbejdet",
+      "Antal kvadratmeter i hele den omkringliggende bygning"
+    ],
+    "correct": 2,
+    "forklaring": "Antallet af personer indgår i anmeldelsen.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 5 / BEK 1328 §12 stk. 2 nr. 5"
+  },
+  {
+    "id": "q133",
+    "emne": "Anmeldelse til Arbejdstilsynet",
+    "spørgsmål": "Hvordan opfattes rengøring for asbeststøv i bekendtgørelsens definitioner?",
+    "options": [
+      "Som asbestarbejde",
+      "Som kun efterarbejde",
+      "Som almindelig rengøring",
+      "Som arbejde uden særlige regler"
+    ],
+    "correct": 0,
+    "forklaring": "Rengøring for asbeststøv hører til asbestarbejde sammen med fjernelse af forurenet materiale.",
+    "kilde": "BEK 1002 §4 / BEK 1328 §5"
+  },
+  {
+    "id": "q134",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvornår skal arbejdsplanen udarbejdes?",
+    "options": [
+      "Efter nedrivningen",
+      "Kun hvis tilsynet beder om det",
+      "Når arbejdet er halvt færdigt",
+      "Inden nedrivning påbegyndes"
+    ],
+    "correct": 3,
+    "forklaring": "Planen skal være skriftlig og omfatte rengøringen.",
+    "kilde": "BEK 1002 §12 stk. 1 / BEK 1328 §13 stk. 1"
+  },
+  {
+    "id": "q135",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvordan skal en arbejdsplan være?",
+    "options": [
+      "Mundtlig, men aftalt med alle",
+      "Skriftlig, også for rengøringen",
+      "Kun en kort huskeliste til lederen",
+      "Kun en håndtegnet skitse af området"
+    ],
+    "correct": 1,
+    "forklaring": "Kravet gælder arbejdet og dets rengøring.",
+    "kilde": "BEK 1002 §12 stk. 1 / BEK 1328 §13 stk. 1"
+  },
+  {
+    "id": "q136",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvornår skal der også udarbejdes en arbejdsplan, ud over nedrivning?",
+    "options": [
+      "Før alt almindeligt elarbejde i et parcelhus",
+      "Før udskiftning af en dørkarm i en lejlighed",
+      "Før almindeligt malerarbejde i en beboelse",
+      "Før oprydning efter brande og omfattende stormskader"
+    ],
+    "correct": 3,
+    "forklaring": "Der kan være asbest i skadede bygninger.",
+    "kilde": "BEK 1002 §12 stk. 2 / BEK 1328 §13 stk. 2"
+  },
+  {
+    "id": "q137",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvordan skal asbestholdige materialer helst fjernes under nedrivning?",
+    "options": [
+      "Samlet i åbne bigbags uden skel mellem materialer",
+      "Blandet sammen med andet almindeligt byggeaffald",
+      "Hver for sig, når det er rimeligt praktisk muligt",
+      "Knust og blandet sammen med andet rivningsaffald"
+    ],
+    "correct": 2,
+    "forklaring": "Undtagelse er, hvis det giver større risiko for udsættelse for asbeststøv.",
+    "kilde": "BEK 1002 §12 stk. 3 / BEK 1328 §13 stk. 3"
+  },
+  {
+    "id": "q138",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvad skal arbejdsplanen navnlig indeholde?",
+    "options": [
+      "Oplysninger om hvem der kører med affaldet og hvornår",
+      "Oplysninger om bygherrens øvrige byggeprojekter og økonomi",
+      "Anmeldelsens oplysninger om sted, metoder og beskyttelse",
+      "Oplysninger om pris, tilbud og betalingsvilkår for opgaven"
+    ],
+    "correct": 2,
+    "forklaring": "Det drejer sig om oplysninger fra anmeldelsens nr. 3, 8 og 9.",
+    "kilde": "BEK 1002 §12 stk. 4 / BEK 1328 §13 stk. 4"
+  },
+  {
+    "id": "q139",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvilket emne skal arbejdsplanen tage stilling til ifølge anmeldelsens punkt 9?",
+    "options": [
+      "Hvordan spredning af asbeststøv til andre områder hindres",
+      "Hvordan arbejdets pris fordeles mellem firmaerne",
+      "Hvordan stilladset beregnes og godkendes",
+      "Hvordan vejret registreres under hele arbejdet"
+    ],
+    "correct": 0,
+    "forklaring": "Punkt 9 er foranstaltninger til beskyttelse af personer.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 9 / BEK 1328 §12 stk. 2 nr. 9"
+  },
+  {
+    "id": "q140",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvilket værn skal arbejdsplanen oplyse om?",
+    "options": [
+      "Hvilket mærke af værktøj der foretrækkes af firmaet",
+      "Hvilke personlige værnemidler der stilles til rådighed",
+      "Hvilken farve og størrelse dragterne har generelt",
+      "Hvem i firmaet der betaler for værnemidlerne og tøjet"
+    ],
+    "correct": 1,
+    "forklaring": "Det indgår i beskrivelsen af foranstaltninger.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 9 c / BEK 1328 §12 stk. 2 nr. 9 c"
+  },
+  {
+    "id": "q141",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvilke faciliteter skal arbejdsplanen og anmeldelsen oplyse om?",
+    "options": [
+      "Faciliteter til dekontaminering af de ansatte",
+      "Faciliteter til kontorarbejde og møder på pladsen",
+      "Faciliteter til kantine for andre håndværkere",
+      "Faciliteter til parkering af biler og maskiner"
+    ],
+    "correct": 0,
+    "forklaring": "Dekontaminering er et af punkterne under foranstaltninger.",
+    "kilde": "BEK 1002 §11 stk. 2 nr. 9 e / BEK 1328 §12 stk. 2 nr. 9 e"
+  },
+  {
+    "id": "q142",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvem må udføre nedrivning af asbest ifølge BEK 1002?",
+    "options": [
+      "Alle byggefirmaer med erfaring i nedrivning",
+      "Virksomheder autoriseret af Erhvervsstyrelsen",
+      "Enhver virksomhed med et asbestkursus bag sig",
+      "Kun virksomheder, der er ejet af kommuner"
+    ],
+    "correct": 1,
+    "forklaring": "BEK 1328 nævner Sikkerhedsstyrelsen som autorisationsmyndighed.",
+    "kilde": "BEK 1002 §6 stk. 1 / BEK 1328 §7 stk. 1"
+  },
+  {
+    "id": "q143",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvornår kan nedrivning udføres uden autorisation?",
+    "options": [
+      "Når virksomheden kun har én ansat til opgaven",
+      "Når arbejdet kun foregår udendørs og i tørvejr",
+      "Når arbejdet udføres om natten uden andre til stede",
+      "Ved kortvarigt nedrivningsarbejde af mindre karakter"
+    ],
+    "correct": 3,
+    "forklaring": "Det gælder fx fjernelse af enkelte tagplader.",
+    "kilde": "BEK 1002 §6 stk. 2 / BEK 1328 §7 stk. 2"
+  },
+  {
+    "id": "q144",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvad skal ske, før nedrivning, reparation eller vedligeholdelse påbegyndes?",
+    "options": [
+      "En vurdering af vejrforhold de næste to uger",
+      "En forundersøgelse af mulige asbestmaterialer",
+      "En aftale med naboerne om støj og arbejdstider",
+      "En kontrol af værktøj og maskiner til arbejdet"
+    ],
+    "correct": 1,
+    "forklaring": "Prøver tages, når det er nødvendigt.",
+    "kilde": "BEK 1002 §9 stk. 1-2 / BEK 1328 §10 stk. 1-2"
+  },
+  {
+    "id": "q145",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvem skal have adgang til prøveresultater fra forundersøgelsen på arbejdsstedet?",
+    "options": [
+      "De ansatte",
+      "Kun leverandøren",
+      "Kun ejeren",
+      "Ingen"
+    ],
+    "correct": 0,
+    "forklaring": "Resultaterne skal være tilgængelige på stedet.",
+    "kilde": "BEK 1002 §9 stk. 4 / BEK 1328 §10 stk. 4"
+  },
+  {
+    "id": "q146",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvor længe skal arbejdsgiveren opbevare asbestprotokollen?",
+    "options": [
+      "Mindst 5 år efter udsættelsens ophør",
+      "Mindst 40 år efter udsættelsens ophør",
+      "Mindst 10 år efter udsættelsens ophør",
+      "Mindst 20 år efter udsættelsens ophør"
+    ],
+    "correct": 1,
+    "forklaring": "Ved virksomhedsophør sendes den til Arbejdstilsynet.",
+    "kilde": "BEK 1002 §39 stk. 5 / BEK 1328 §39 stk. 5"
+  },
+  {
+    "id": "q147",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvad skal registreres i asbestprotokollen om den enkelte ansatte?",
+    "options": [
+      "Antal sygedage og fraværsårsager i hele året",
+      "Lønnen, ferien og pensionsindbetalinger i året",
+      "Arten og varigheden af arbejdet og udsættelsen",
+      "Privat adresse, fødselsdag og pårørende"
+    ],
+    "correct": 2,
+    "forklaring": "Det gælder ansatte, der udfører asbestarbejde.",
+    "kilde": "BEK 1002 §39 stk. 1 / BEK 1328 §39 stk. 1"
+  },
+  {
+    "id": "q148",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvornår skal den ansatte have udleveret sine oplysninger fra protokollen?",
+    "options": [
+      "Senest ved ansættelsesforholdets ophør",
+      "Aldrig, de er kun til Arbejdstilsynet",
+      "Hver måned sammen med lønseddel og skema",
+      "Først når den ansatte har været der 5 år"
+    ],
+    "correct": 0,
+    "forklaring": "Oplysningerne udleveres til den ansatte.",
+    "kilde": "BEK 1002 §39 stk. 6 / BEK 1328 §39 stk. 6"
+  },
+  {
+    "id": "q149",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvem skal have adgang til protokollens kollektive og anonyme oplysninger?",
+    "options": [
+      "Kun nyansatte og vikarer i virksomheden",
+      "Kun naboer til byggepladsen og deres ejere",
+      "De ansatte og deres repræsentanter",
+      "Kun leverandøren af asbestprodukterne"
+    ],
+    "correct": 2,
+    "forklaring": "Den enkelte har selv adgang til sine egne oplysninger.",
+    "kilde": "BEK 1002 §39 stk. 3 / BEK 1328 §39 stk. 3"
+  },
+  {
+    "id": "q150",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvor ofte skal ansatte have adgang til en helbredsundersøgelse, mindst?",
+    "options": [
+      "Mindst én gang hvert 10. år",
+      "Mindst én gang hvert 5. år",
+      "Mindst én gang hvert halve år",
+      "Mindst én gang hvert 3. år"
+    ],
+    "correct": 3,
+    "forklaring": "Der skal desuden være adgang til en undersøgelse, inden asbestarbejde begynder.",
+    "kilde": "BEK 1002 §40 stk. 1 / BEK 1328 §40 stk. 1"
+  },
+  {
+    "id": "q151",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvornår træder BEK 1002 i kraft?",
+    "options": [
+      "21. december 2025",
+      "12. november 2026",
+      "1. januar 2027",
+      "1. januar 2026"
+    ],
+    "correct": 2,
+    "forklaring": "BEK 1002 ophæver BEK 1328, som trådte i kraft 21. december 2025.",
+    "kilde": "BEK 1002 §44 / BEK 1328 §44"
+  },
+  {
+    "id": "q152",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvilken bekendtgørelse ophæves af BEK 1002?",
+    "options": [
+      "Lov om arbejdsmiljø i sin nuværende udgave",
+      "Straffelovens kapitel om juridiske personer",
+      "Bekendtgørelse nr. 1328 af 19. november 2025",
+      "Bekendtgørelse nr. 613 af 29. juni 2026"
+    ],
+    "correct": 2,
+    "forklaring": "BEK 1328 gælder frem til 1. januar 2027.",
+    "kilde": "BEK 1002 §44 stk. 2"
+  },
+  {
+    "id": "q153",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Kan Arbejdstilsynet tillade afvigelser fra bekendtgørelsen i særlige tilfælde?",
+    "options": [
+      "Nej, der kan aldrig gives lov til afvigelser",
+      "Ja, men ikke fra forbuddet mod højtryksspuling",
+      "Ja, men kun for private og for mindre opgaver",
+      "Ja, også fra forbuddet mod højtryksspuling"
+    ],
+    "correct": 1,
+    "forklaring": "Afvigelser kræver, at det skønnes rimeligt og fuldt forsvarligt.",
+    "kilde": "BEK 1002 §41 / BEK 1328 §41"
+  },
+  {
+    "id": "q154",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvilken straf kan overtrædelse af bekendtgørelsen medføre?",
+    "options": [
+      "Bøde og fængsel i indtil 10 år",
+      "Kun frakendelse af autorisation",
+      "Kun en skriftlig advarsel fra tilsynet",
+      "Bøde eller fængsel i indtil 2 år"
+    ],
+    "correct": 3,
+    "forklaring": "Straffen gælder med mindre højere straf er forskyldt efter anden lovgivning.",
+    "kilde": "BEK 1002 §43 / BEK 1328 §43"
+  },
+  {
+    "id": "q155",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvad forstås ved asbestholdigt materiale i bekendtgørelsen?",
+    "options": [
+      "Materiale med asbestfibre eller bevidst tilsat asbest",
+      "Kun materiale med mindst 50% hvid asbest",
+      "Kun plader af cement og andre byggeplader",
+      "Kun materiale der er fremstillet efter 1988"
+    ],
+    "correct": 0,
+    "forklaring": "Definitionen dækker alle materialer, der er fremstillet med asbest.",
+    "kilde": "BEK 1002 §3 / BEK 1328 §4"
+  },
+  {
+    "id": "q156",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvad skal arbejdsgiveren registrere, hvis en bygning er fast arbejdssted?",
+    "options": [
+      "Kun asbest på bygningens facade og tag udvendigt",
+      "Alle ansattes ferieønsker og mødetider i bygningen",
+      "Beskadigede asbestmaterialer indvendigt i bygningen",
+      "Alle nyindkøbte maskiner og værktøjer i bygningen"
+    ],
+    "correct": 2,
+    "forklaring": "Materialerne skal indkapsles eller fjernes, når de er beskadigede.",
+    "kilde": "BEK 1002 §33 stk. 1 / BEK 1328 §34 stk. 1"
+  },
+  {
+    "id": "q157",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvad skal ske ved uheld og unormale forhold, der kan øge risikoen for asbeststøv?",
+    "options": [
+      "Personerne på arbejdsstedet underrettes straks",
+      "Der arbejdes videre som normalt uden underretning",
+      "Der ventes med underretning, til analysen er klar",
+      "Der ventes med underretning til næste hverdag"
+    ],
+    "correct": 0,
+    "forklaring": "Kun nødvendige personer må opholde sig i området.",
+    "kilde": "BEK 1002 §28 stk. 1 / BEK 1328 §29 stk. 1"
+  },
+  {
+    "id": "q158",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvad skal oplæring og instruktion bl.a. omfatte?",
+    "options": [
+      "Regnskab, bogføring og momsindberetning for firmaet",
+      "Salg, markedsføring og kundebehandling for virksomheden",
+      "Kun brug af kraftværktøj og maskiner på pladsen",
+      "Sundhedsrisici, grænseværdier, værnemidler og affald"
+    ],
+    "correct": 3,
+    "forklaring": "Det omfatter også nødvendigheden af at undlade at ryge.",
+    "kilde": "BEK 1002 §32 / BEK 1328 §33"
+  },
+  {
+    "id": "q159",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvilken uddannelse kræves af den, der selv udfører autorisationskrævende nedrivning?",
+    "options": [
+      "Den 4-dages uddannelse 22907",
+      "Et 1-dages introduktionskursus",
+      "Ingen uddannelse overhovedet",
+      "Kun en førstehjælpsattest"
+    ],
+    "correct": 0,
+    "forklaring": "Det samme gælder ansatte, indlejede og selvstændige. Kilde er Arbejdstilsynets hjemmeside.",
+    "kilde": "Arbejdstilsynet (ekstern kilde). Kompendiet s. 1. BEK 1002 §6 / BEK 1328 §7"
+  },
+  {
+    "id": "q160",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvilken uddannelse kræves ved kortvarigt nedrivningsarbejde af mindre karakter, fx få tagplader?",
+    "options": [
+      "Ingen uddannelse overhovedet",
+      "Kun en førstehjælpsattest fra Røde Kors",
+      "Et 1-dages introduktionskursus",
+      "Den 2-dages uddannelse 22906"
+    ],
+    "correct": 3,
+    "forklaring": "Arbejdet kræver ikke autorisation. Kilde er Arbejdstilsynets hjemmeside.",
+    "kilde": "Arbejdstilsynet (ekstern kilde). BEK 1002 §6 stk. 2 / BEK 1328 §7 stk. 2"
+  },
+  {
+    "id": "q161",
+    "emne": "Bekendtgørelsen",
+    "spørgsmål": "Hvordan får arbejdsmiljøorganisationen fra 2027 adgang til analyseresultater?",
+    "options": [
+      "Gennem en mundtlig oplysning fra arbejdsgiveren",
+      "Direkte fra det laboratorium, der har udstedt dem",
+      "Via en kopi, som arbejdsgiveren selv videregiver",
+      "Gennem naboerne, der er påvirket af arbejdet"
+    ],
+    "correct": 1,
+    "forklaring": "Det kan fx ske med en QR-kode eller et login. Reglen er ny i BEK 1002 og findes ikke i BEK 1328.",
+    "kilde": "BEK 1002 §38"
+  },
+  {
+    "id": "q162",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvad er grænseværdien for asbest i dag?",
+    "options": [
+      "0,3 fibre/cm³",
+      "0,03 fibre/cm³",
+      "0,003 fibre/cm³",
+      "3 fibre/cm³"
+    ],
+    "correct": 2,
+    "forklaring": "Værdien gælder som 8-timers gennemsnit.",
+    "kilde": "BEK nr. 613 af 29.6.2026, bilag 2"
+  },
+  {
+    "id": "q163",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvor meget er grænseværdien fra 21. december 2029?",
+    "options": [
+      "0,02 fibre/cm³",
+      "0,005 fibre/cm³",
+      "0,0002 fibre/cm³",
+      "0,002 fibre/cm³"
+    ],
+    "correct": 3,
+    "forklaring": "Den nuværende grænseværdi er 0,003 fibre/cm³.",
+    "kilde": "BEK nr. 613 af 29.6.2026, bilag 2"
+  },
+  {
+    "id": "q164",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvor mange fibre pr. m³ svarer 0,003 fibre/cm³ til?",
+    "options": [
+      "300 fibre/m³",
+      "3.000 fibre/m³",
+      "30.000 fibre/m³",
+      "300.000 fibre/m³"
+    ],
+    "correct": 1,
+    "forklaring": "En m³ er 1.000.000 cm³.",
+    "kilde": "BEK nr. 613 af 29.6.2026, bilag 2"
+  },
+  {
+    "id": "q165",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvilken referenceperiode bruges til grænseværdien?",
+    "options": [
+      "2 timer",
+      "8 timer",
+      "1 time",
+      "24 timer"
+    ],
+    "correct": 1,
+    "forklaring": "Prøvetagningen skal være repræsentativ for en referenceperiode på otte timer.",
+    "kilde": "BEK 1002 §34 stk. 2 / BEK 1328 §35 stk. 2"
+  },
+  {
+    "id": "q166",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvilke fibre tæller med ved måling af asbest?",
+    "options": [
+      "Kun fibre længere end 10 µm og tykkere end 3 µm",
+      "Kun fibre kortere end 5 µm og tykkere end 3 µm",
+      "Alle fibre uanset deres længde og tykkelse i luften",
+      "Længere end 5 µm, tyndere end 3 µm, forhold over 3:1"
+    ],
+    "correct": 3,
+    "forklaring": "Det er et krav til analysen af luftprøver.",
+    "kilde": "BEK 1002 §34 stk. 3 / BEK 1328 §35 stk. 3"
+  },
+  {
+    "id": "q167",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvilke metoder skal bruges til at tælle fibre i luftprøver fra 2030?",
+    "options": [
+      "Scanning- eller transmissions-elektronmikroskopi",
+      "Kun fasekontrastmikroskopi (PCM), ligesom i dag",
+      "Kun vejning af den samlede støvmængde på filteret",
+      "Kun optælling med det blotte øje og en lup"
+    ],
+    "correct": 0,
+    "forklaring": "Til og med 20. december 2029 kan PCM bruges i stedet.",
+    "kilde": "BEK 1002 §34 stk. 3-4 / BEK 1328 §35 stk. 3-4"
+  },
+  {
+    "id": "q168",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvad må der bruges til optælling af fibre til og med 20. december 2029?",
+    "options": [
+      "Kun håndtælling uden brug af mikroskop",
+      "Ingen andre metoder end SEM og TEM",
+      "Kun røntgen af filtrene i laboratoriet",
+      "Også fasekontrastmikroskopi (PCM)"
+    ],
+    "correct": 3,
+    "forklaring": "Det er et tillæg til SEM og TEM.",
+    "kilde": "BEK 1002 §34 stk. 4 / BEK 1328 §35 stk. 4"
+  },
+  {
+    "id": "q169",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvordan skal analyse af luftprøver foretages?",
+    "options": [
+      "Som akkrediteret prøvning",
+      "Af den ansatte selv",
+      "Af bygherren uden metode",
+      "Med en hurtigtest fra byggemarkedet"
+    ],
+    "correct": 0,
+    "forklaring": "Analysen skal ske efter en egnet, anerkendt metode.",
+    "kilde": "BEK 1002 §34 stk. 3 / BEK 1328 §35 stk. 3"
+  },
+  {
+    "id": "q170",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvad skal der ske, hvis luftmålinger viser, at grænseværdien overskrides?",
+    "options": [
+      "Der tages kun en ny prøve næste måned",
+      "Arbejdet skal straks indstilles",
+      "Arbejdet fortsætter helt uændret videre",
+      "Der ventes en uge, før noget gøres"
+    ],
+    "correct": 1,
+    "forklaring": "Årsagen skal påvises, og en ny måling tages efter afhjælpning.",
+    "kilde": "BEK 1002 §35 stk. 1-2 / BEK 1328 §36 stk. 1-2"
+  },
+  {
+    "id": "q171",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvem skal underrettes snarest muligt, hvis grænseværdien overskrides?",
+    "options": [
+      "Kun naboerne til byggepladsen og kommunen",
+      "Kun bygherren og dennes rådgivende ingeniør",
+      "Ingen, før tilsynet har været på besøg",
+      "Berørte ansatte og arbejdsmiljøorganisationen"
+    ],
+    "correct": 3,
+    "forklaring": "Arbejdsgiveren orienterer også om årsagerne.",
+    "kilde": "BEK 1002 §36 / BEK 1328 §37"
+  },
+  {
+    "id": "q172",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvilken grænse anbefaler WHO ifølge kompendiet for udendørs miljø?",
+    "options": [
+      "500 fibre/m³",
+      "50.000 fibre/m³",
+      "3.000 fibre/m³",
+      "50 fibre/m³"
+    ],
+    "correct": 0,
+    "forklaring": "WHO's anbefaling er langt lavere end grænseværdien på arbejdspladsen.",
+    "kilde": "Kompendium s. 69"
+  },
+  {
+    "id": "q173",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvordan lå skånsom nedtagning af tagplader i forhold til grænseværdien i kompendiets målinger?",
+    "options": [
+      "Præcis på grænseværdien på 3.000 fibre/m³",
+      "Under grænseværdien, under 100 fibre/m³",
+      "Over grænseværdien på 3.000 fibre/m³",
+      "Ved WHO's grænse på ca. 500 fibre/m³"
+    ],
+    "correct": 2,
+    "forklaring": "Skånsom nedtagning gav 7.230 til 9.671 fibre/m³, altså over 3.000.",
+    "kilde": "Kompendium s. 71"
+  },
+  {
+    "id": "q174",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvor ligger normal nedtagning af tagplader i kompendiets målinger?",
+    "options": [
+      "7.230 til 9.671 fibre/m³",
+      "46.557 til 130.322 fibre/m³",
+      "200.000 til 8.400.000 fibre/m³",
+      "4.371 til 25.769 fibre/m³"
+    ],
+    "correct": 1,
+    "forklaring": "Det er langt over grænseværdien på 3.000 fibre/m³.",
+    "kilde": "Kompendium s. 70"
+  },
+  {
+    "id": "q175",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvor ligger indpakning af tagplader og isolering i kompendiets målinger?",
+    "options": [
+      "4.371 til 25.769 fibre/m³",
+      "46.557 til 130.322 fibre/m³",
+      "2.000.000 til 40.000.000 fibre/m³",
+      "7.230 til 9.671 fibre/m³"
+    ],
+    "correct": 0,
+    "forklaring": "Selv indpakning ligger over grænseværdien på 3.000 fibre/m³.",
+    "kilde": "Kompendium s. 72"
+  },
+  {
+    "id": "q176",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvor høj var fiberkoncentrationen ved fjernelse af asbestisolering i kompendiets målinger?",
+    "options": [
+      "4.371 til 25.769 fibre/m³",
+      "7.230 til 9.671 fibre/m³",
+      "2.000.000 til 40.000.000 fibre/m³",
+      "46.557 til 130.322 fibre/m³"
+    ],
+    "correct": 2,
+    "forklaring": "Det er blandt de højeste værdier i målingerne.",
+    "kilde": "Kompendium s. 58"
+  },
+  {
+    "id": "q177",
+    "emne": "Grænseværdi og måling",
+    "spørgsmål": "Hvem skal høres om tilrettelæggelsen af luftprøvetagning?",
+    "options": [
+      "Leverandøren af udstyr til luftmåling",
+      "Bygherren og dennes rådgivere alene",
+      "Arbejdsmiljøorganisationen eller de ansatte",
+      "Naboerne omkring byggepladsen og kommunen"
+    ],
+    "correct": 2,
+    "forklaring": "Arbejdsgiveren vurderer også resultaterne sammen med dem.",
+    "kilde": "BEK 1002 §34 stk. 5-6 / BEK 1328 §35 stk. 5-6"
+  },
+  {
+    "id": "q178",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Kan grå B5 bølgeplader fra 1987 indeholde asbest?",
+    "options": [
+      "Ja, ca. 90% hvid asbest",
+      "Nej, kun plader fra før 1970",
+      "Ja, ca. 10% hvid asbest",
+      "Nej, de er fra efter forbuddet"
+    ],
+    "correct": 2,
+    "forklaring": "Asbest i byggeri blev ulovligt i 1988, og B5 og B9 i grå blev fremstillet til 1988.",
+    "kilde": "Kompendium s. 7, 30"
+  },
+  {
+    "id": "q179",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvad kan der ligge på loftisoleringen under gamle bølgeplader?",
+    "options": [
+      "Drys fra tagpladerne med asbestfibre",
+      "Frisk isolering helt uden asbestrisiko",
+      "Rent plastmateriale uden nogen risiko",
+      "Kun almindeligt støv fra byggepladsen"
+    ],
+    "correct": 0,
+    "forklaring": "Det skal der tages hensyn til ved tagarbejde.",
+    "kilde": "Kompendium s. 7"
+  },
+  {
+    "id": "q180",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvor længe må man højst bruge turbomaske ved nedrivning af tagplader?",
+    "options": [
+      "6 timer pr. dag",
+      "4 timer pr. dag",
+      "2 timer pr. dag",
+      "8 timer pr. dag"
+    ],
+    "correct": 1,
+    "forklaring": "Der skal være pause senest efter 2 timer.",
+    "kilde": "BEK 1002 §24 stk. 3 / BEK 1328 §25 stk. 3"
+  },
+  {
+    "id": "q181",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvordan tages bølgeplader ned for at begrænse støv?",
+    "options": [
+      "Ved at kaste dem ned i en container nedenfor",
+      "Ved at knuse dem i mindre stykker på taget",
+      "Ved at skære dem i stykker med en vinkelsliber",
+      "Skånsomt i hele plader med hånddrevet værktøj"
+    ],
+    "correct": 3,
+    "forklaring": "Kompendiets målinger er markant lavere ved skånsom nedtagning.",
+    "kilde": "Kompendium s. 71, 81"
+  },
+  {
+    "id": "q182",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvad gør man med pladerne efter nedtagning?",
+    "options": [
+      "Pakker dem straks ind i lukket, mærket emballage",
+      "Lader dem ligge udækkede på jorden til næste dag",
+      "Kører dem til byggemarkedets almindelige container",
+      "Stabler dem løst op uden afdækning eller emballage"
+    ],
+    "correct": 0,
+    "forklaring": "Støvende affald befugtes før emballering.",
+    "kilde": "BEK 1002 §30-31 / BEK 1328 §31-32. Kompendium s. 72"
+  },
+  {
+    "id": "q183",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvad er første skridt ved aftagning af dragt i kompendiets tagløsning?",
+    "options": [
+      "Bad og tøjskift uden forudgående rengøring",
+      "Aftagning af dragten direkte oppe på taget",
+      "Rengøring af dragt og maske i afmærket område",
+      "Aftagning af masken allerede oppe på taget"
+    ],
+    "correct": 2,
+    "forklaring": "Først derefter aftages dragten.",
+    "kilde": "Kompendium s. 79"
+  },
+  {
+    "id": "q184",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvor opbevares masken og rent tøj i kompendiets miljøvogn?",
+    "options": [
+      "Uden for vognen",
+      "I område 3",
+      "I område 1",
+      "I område 2"
+    ],
+    "correct": 3,
+    "forklaring": "Område 1 er til aftagning og bad, område 3 til spiseområde.",
+    "kilde": "Kompendium s. 79"
+  },
+  {
+    "id": "q185",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvad bruges miljøvognens område 3 til?",
+    "options": [
+      "Opbevaring af affald",
+      "Rent spiseområde",
+      "Baderum",
+      "Forurenet depot"
+    ],
+    "correct": 1,
+    "forklaring": "Det ligger uden for arbejdsområdet.",
+    "kilde": "Kompendium s. 79"
+  },
+  {
+    "id": "q186",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvor mange personer må udsættes for asbeststøv ved tagarbejde?",
+    "options": [
+      "Mindst to personer ad gangen",
+      "Et minimum",
+      "Kun dem der er ansat for nylig",
+      "Alle der er på byggepladsen"
+    ],
+    "correct": 1,
+    "forklaring": "Antallet af udsatte skal begrænses.",
+    "kilde": "BEK 1002 §8 stk. 3 / BEK 1328 §9 stk. 3"
+  },
+  {
+    "id": "q187",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvilket arbejde er det, hvis pladerne kun menes at indeholde asbest og analysen mangler?",
+    "options": [
+      "Asbestarbejde, indtil analysen viser andet",
+      "Arbejde, der ikke er omfattet af reglerne",
+      "Almindeligt tagarbejde indtil analysen foreligger",
+      "Arbejde der kun kræver en støvmaske på"
+    ],
+    "correct": 0,
+    "forklaring": "Mistanke er nok til at følge asbestreglerne.",
+    "kilde": "BEK 1002 §9 stk. 1 / BEK 1328 §10 stk. 1"
+  },
+  {
+    "id": "q188",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvor sættes skiltene 'Asbest' og 'Adgang forbudt' ved et tagarbejde?",
+    "options": [
+      "Kun på stilladsets øverste platform",
+      "Kun inde i slusen mellem kamrene",
+      "Ved alle adgange til arbejdsområdet",
+      "Kun ved bygningens hovedindgang"
+    ],
+    "correct": 2,
+    "forklaring": "Hele arbejdsområdet skal afmærkes tydeligt.",
+    "kilde": "Kompendium s. 74"
+  },
+  {
+    "id": "q189",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvad gør skiltet 'Adgang forbudt' opmærksom på?",
+    "options": [
+      "At uvedkommende ikke må komme ind",
+      "At kun besøgende med guide må komme ind",
+      "At man skal tage sko af i området",
+      "At området kun må betrædes med hjelm"
+    ],
+    "correct": 0,
+    "forklaring": "Skiltet advarer sammen med 'Asbest' om asbestfaren.",
+    "kilde": "Kompendium s. 74"
+  },
+  {
+    "id": "q190",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvad advarer skiltet 'Asbest' om?",
+    "options": [
+      "At der er fare for høje spændinger",
+      "At der er fare for faldende genstande",
+      "At der arbejdes med brandfarlige væsker",
+      "At der er fare for asbest i området"
+    ],
+    "correct": 3,
+    "forklaring": "Skiltet advarer om asbestfaren, mens 'Adgang forbudt' fortæller, at området er lukket.",
+    "kilde": "Kompendium s. 74"
+  },
+  {
+    "id": "q191",
+    "emne": "Skiltning og afgrænsning",
+    "spørgsmål": "Hvad er formålet med at afgrænse områder med asbestarbejde?",
+    "options": [
+      "At spare på antallet af skilte og afmærkning",
+      "At færrest mulige personer udsættes for støv",
+      "At gøre det nemt for alle at komme igennem",
+      "At skjule arbejdet for forbipasserende"
+    ],
+    "correct": 1,
+    "forklaring": "Kun personer med asbestarbejde eller nødvendigt arbejde må komme ind.",
+    "kilde": "BEK 1002 §13 stk. 1 og §8 stk. 3 / BEK 1328 §14 stk. 1 og §9 stk. 3"
+  },
+  {
+    "id": "q192",
+    "emne": "Affald",
+    "spørgsmål": "Hvorfor befugtes støvende asbestaffald før emballering?",
+    "options": [
+      "For at affaldet kan genbruges bagefter",
+      "For at begrænse støvet, når det pakkes",
+      "For at gøre emballagen lettere at lukke",
+      "For at gøre affaldet lettere at veje op"
+    ],
+    "correct": 1,
+    "forklaring": "Befugtning binder støvet, så færre fibre kommer i luften.",
+    "kilde": "BEK 1002 §30 stk. 2 / BEK 1328 §31 stk. 2. Kompendium s. 81"
+  },
+  {
+    "id": "q193",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvilket fodtøj kan bruges til tagarbejde ud over gummistøvler?",
+    "options": [
+      "Lav støvle af vandafvisende, åndbart læder",
+      "Almindelige snørede sikkerhedssko uden overtræk",
+      "Gymnastiksko med tape over snørebåndene",
+      "Sandaler med tætsluttende tape om tåen"
+    ],
+    "correct": 0,
+    "forklaring": "Den er dog ikke så let at gøre ren som gummistøvler.",
+    "kilde": "Kompendium s. 66"
+  },
+  {
+    "id": "q194",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvorfor kan grå B5 bølgeplader fra 1987 indeholde asbest?",
+    "options": [
+      "Fordi 1987 er før de første asbestplader",
+      "Fordi kun røde plader fra 1987 har asbest",
+      "Grå B5 og B9 blev fremstillet frem til 1988",
+      "Fordi asbest først blev forbudt i 1995"
+    ],
+    "correct": 2,
+    "forklaring": "Plader af denne type blev desuden lagt på tage helt til 1990.",
+    "kilde": "Kompendium s. 7, 30"
+  },
+  {
+    "id": "q195",
+    "emne": "Tagarbejde med bølgeeternit",
+    "spørgsmål": "Hvad er en miljøvogn ved tagarbejde i kompendiets løsning?",
+    "options": [
+      "Et værksted til reparation af værktøj",
+      "Et depot til opbevaring af asbestaffald",
+      "Et kontor til planlægning af tagarbejdet",
+      "Et rum med bad, rent tøj og spiseområde"
+    ],
+    "correct": 3,
+    "forklaring": "Dragt og maske rengøres uden for vognen, før dragten tages af.",
+    "kilde": "Kompendium s. 78, 79"
+  },
+  {
+    "id": "q196",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvem skal udarbejde arbejdsplanen, og hvornår?",
+    "options": [
+      "Den enkelte ansatte, efter arbejdets start",
+      "Arbejdsgiveren, inden arbejdet starter",
+      "Arbejdstilsynet, inden arbejdet starter",
+      "Kommunen, når arbejdet er færdigt"
+    ],
+    "correct": 1,
+    "forklaring": "Planen skal være skriftlig og gælde nedrivningen, herunder rengøringen.",
+    "kilde": "BEK 1002 §12 stk. 1 / BEK 1328 §13 stk. 1"
+  },
+  {
+    "id": "q197",
+    "emne": "Arbejdsplan",
+    "spørgsmål": "Hvilke oplysninger om selve arbejdet skal arbejdsplanen indeholde?",
+    "options": [
+      "Ejerens ønsker til farver og nyt udseende",
+      "Ansattes løn, ferie og arbejdstider",
+      "Arbejdets pris, tidsplan og betalingsform",
+      "Arbejdets art, omfang, metoder og hjælpemidler"
+    ],
+    "correct": 3,
+    "forklaring": "Det følger af anmeldelsens punkt 8, som planen skal indeholde.",
+    "kilde": "BEK 1002 §12 stk. 4 og §11 stk. 2 nr. 8 / BEK 1328 §13 stk. 4 og §12 stk. 2 nr. 8"
+  }
+]
